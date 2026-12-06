@@ -11,7 +11,8 @@ its source. CS 2680 final project; the poster is
 All in the browser, nothing to build or run. You need Chrome, a HarvardKey and a key
 for the course model API (<https://api.cs2680.com/dashboard>).
 
-1. **Download** this repository and unzip it (or `git clone` it).
+1. **Download** this repository: on GitHub, **Code → Download ZIP**, and unzip it; or
+   `git clone https://github.com/Jacquelineplj/CourseLens.git`.
 2. **Load the extension**: open `chrome://extensions`, turn on **Developer mode**, click
    **Load unpacked** and choose the `extension` folder. A settings page opens.
 3. **Paste your course API key** there. The page answers "Ready: the key works".
