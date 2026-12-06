@@ -1,0 +1,1421 @@
+{
+  "set": "school-sample-2",
+  "heldOut": true,
+  "stratifiedBy": "school",
+  "note": "Random sample drawn 2026-12-03: 30 taught courses from each of 5 schools (150 courses) listed for 2027 Spring, seed 2; the syllabus part covers 0 of them (0 per school). Development courses excluded, and the 180 courses of earlier samples.",
+  "drawn": {
+    "term": "2027 Spring",
+    "seed": 2,
+    "perSchool": 30,
+    "syllabusPerSchool": 0,
+    "excludedEarlierCourses": 180,
+    "population": {
+      "FAS": {
+        "courses": 1102,
+        "courseTypes": [
+          "Lecture",
+          "Seminar",
+          "Studio",
+          "Workshop",
+          "Conference Course",
+          "Colloquium",
+          "Project",
+          "Discussion",
+          "Films",
+          "Performance"
+        ]
+      },
+      "HGSE": {
+        "courses": 123,
+        "courseTypes": [
+          "Regular Course",
+          "Lecture",
+          "Colloquium",
+          "Residency"
+        ]
+      },
+      "HKS": {
+        "courses": 106,
+        "courseTypes": [
+          "Lecture"
+        ]
+      },
+      "HMS": {
+        "courses": 125,
+        "courseTypes": [
+          "Discipline Specific",
+          "Lecture",
+          "Required",
+          "Elective",
+          "Seminar",
+          "Lecture/Workshop",
+          "AISC",
+          "BMI",
+          "Workshop"
+        ]
+      },
+      "HSPH": {
+        "courses": 185,
+        "courseTypes": [
+          "Lecture",
+          "Seminar",
+          "Online",
+          "Case Study",
+          "Discussion"
+        ]
+      }
+    }
+  },
+  "courses": [
+    {
+      "courseId": "160569",
+      "query": "160569",
+      "code": "MUSIC 297R",
+      "title": "Musical Systems",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Music"
+    },
+    {
+      "courseId": "220650",
+      "query": "220650",
+      "code": "HEB 123",
+      "title": "Dogs: Behavior, evolution, and domestication",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Human Biology, Behavior,& Evol"
+    },
+    {
+      "courseId": "156439",
+      "query": "156439",
+      "code": "GOV 2576",
+      "title": "Politics of Race, Ethnicity and Immigration",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Government"
+    },
+    {
+      "courseId": "233194",
+      "query": "233194",
+      "code": "ENGLISH CLNW",
+      "title": "Writing the Natural World: from Creation Myths to Catastrophe",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "English"
+    },
+    {
+      "courseId": "127863",
+      "query": "127863",
+      "code": "PORTUG 11",
+      "title": "Beginning Portuguese II: Beyond Copacabana",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Romance Languages & Lit"
+    },
+    {
+      "courseId": "217789",
+      "query": "217789",
+      "code": "ENGLISH 320",
+      "title": "G1 Proseminar",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "English"
+    },
+    {
+      "courseId": "113711",
+      "query": "113711",
+      "code": "WELSH 225B",
+      "title": "Medieval Welsh Prose and Poetry",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Celtic Languages & Literatures"
+    },
+    {
+      "courseId": "161278",
+      "query": "161278",
+      "code": "KOREAN 123XB",
+      "title": "Intermediate Korean for Advanced Beginners",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "East Asian Langs & Civ"
+    },
+    {
+      "courseId": "224901",
+      "query": "224901",
+      "code": "FYSEMR 57Z",
+      "title": "Unlocking the Power of Immunology – From Fundamental Principles to Innovative Research Routes",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "First Year Seminar Program"
+    },
+    {
+      "courseId": "233204",
+      "query": "233204",
+      "code": "GOV 94OH",
+      "title": "Nationalism and Conflict through the Lens of Palestinian-Israeli Relations",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Government"
+    },
+    {
+      "courseId": "226765",
+      "query": "226765",
+      "code": "FYSEMR 74F",
+      "title": "Human Learning in the Age of AI",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "First Year Seminar Program"
+    },
+    {
+      "courseId": "138072",
+      "query": "138072",
+      "code": "MUSIC 142R",
+      "title": "Foundations of Modern Jazz",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Music"
+    },
+    {
+      "courseId": "222831",
+      "query": "222831",
+      "code": "PORTUG 52",
+      "title": "Advanced Portuguese II: Sounds of Brazil: Writing Through Music",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Romance Languages & Lit"
+    },
+    {
+      "courseId": "123220",
+      "query": "123220",
+      "code": "AFVS 158AR",
+      "title": "Sensory Ethnography 1",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Art, Film, and Visual Studies"
+    },
+    {
+      "courseId": "225837",
+      "query": "225837",
+      "code": "AFRAMER 223",
+      "title": "Storied Lives: Methods in Oral History",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "African & African Amer Studies"
+    },
+    {
+      "courseId": "156356",
+      "query": "156356",
+      "code": "ECON 1759",
+      "title": "The Financial System and the Central Bank",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Economics"
+    },
+    {
+      "courseId": "109942",
+      "query": "109942",
+      "code": "GOV 94SAF",
+      "title": "E&L Safra Undergraduate Ethics Fellowship Seminar",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Government"
+    },
+    {
+      "courseId": "233942",
+      "query": "233942",
+      "code": "PHYSCI 150",
+      "title": "SPARK: Scientific Prototyping with Agentic Reasoning and Knowledge",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Physical Sciences"
+    },
+    {
+      "courseId": "119020",
+      "query": "119020",
+      "code": "TDM 115",
+      "title": "Acting Shakespeare",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Theater, Dance & Media"
+    },
+    {
+      "courseId": "131270",
+      "query": "131270",
+      "code": "ENG-SCI 120",
+      "title": "Introduction to the Mechanics of Solids",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Engineering Sciences"
+    },
+    {
+      "courseId": "156496",
+      "query": "156496",
+      "code": "ESE 133",
+      "title": "Atmospheric Chemistry",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Environmental Sci & Engineer"
+    },
+    {
+      "courseId": "233122",
+      "query": "233122",
+      "code": "CLASPHIL 2007",
+      "title": "Plato on Knowledge",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Classics"
+    },
+    {
+      "courseId": "203603",
+      "query": "203603",
+      "code": "HISTSCI 3003B",
+      "title": "Research Methods and Practices in the History of Science",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "History of Science"
+    },
+    {
+      "courseId": "123674",
+      "query": "123674",
+      "code": "LIFESCI 2",
+      "title": "Anatomy and Physiology",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Organismic & Evolutionary Biol"
+    },
+    {
+      "courseId": "224291",
+      "query": "224291",
+      "code": "CHNSHIS 146",
+      "title": "The Modern History of Rural China",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "East Asian Langs & Civ"
+    },
+    {
+      "courseId": "218288",
+      "query": "218288",
+      "code": "PHYSICS 195B",
+      "title": "Introduction to Quantum Materials and Devices",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Physics"
+    },
+    {
+      "courseId": "215751",
+      "query": "215751",
+      "code": "IMMUN 203",
+      "title": "Advances in Immunology",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Immunology"
+    },
+    {
+      "courseId": "114796",
+      "query": "114796",
+      "code": "MCB 65",
+      "title": "Physical Biochemistry: Understanding Macromolecular Machines",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Molecular & Cellular Biology"
+    },
+    {
+      "courseId": "225874",
+      "query": "225874",
+      "code": "BMIF 301",
+      "title": "AI in Medicine Clinical Experience I",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Biomedical Informatics"
+    },
+    {
+      "courseId": "119807",
+      "query": "119807",
+      "code": "BIOPHYS 205",
+      "title": "Computational and Functional Genomics",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Biophysics"
+    },
+    {
+      "courseId": "226886",
+      "query": "226886",
+      "code": "EDU A751",
+      "title": "Opening Doors: The Future of Community College",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "233736",
+      "query": "233736",
+      "code": "EDU BA10BY",
+      "title": "Capstone Course: Professional Engagement Initiative (PEI)",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "181228",
+      "query": "181228",
+      "code": "EDU T523",
+      "title": "Formative Evaluation for Educational Product Development",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "220733",
+      "query": "220733",
+      "code": "EDU T801",
+      "title": "Teaching Climate Change",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "180761",
+      "query": "180761",
+      "code": "EDU H860",
+      "title": "The Science of Teaching Reading: Preventing and Addressing Reading Difficulties",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "220835",
+      "query": "220835",
+      "code": "EDU T266D",
+      "title": "Mathematics Teaching Routines for Supporting Productive Student Engagement",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "218776",
+      "query": "218776",
+      "code": "EDU T909",
+      "title": "Research Seminar on Teachers and Teaching",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "226810",
+      "query": "226810",
+      "code": "EDU T567",
+      "title": "Becoming AI Literate for the Future of Education: Concepts, Techniques, and Applications",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "213659",
+      "query": "213659",
+      "code": "EDU T537",
+      "title": "Rapid Prototyping of Educational Products",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "224741",
+      "query": "224741",
+      "code": "EDU T010",
+      "title": "Education in Carceral Spaces",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "214534",
+      "query": "214534",
+      "code": "EDU A310C",
+      "title": "Faith, Education, and Leadership",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "180978",
+      "query": "180978",
+      "code": "EDU S802",
+      "title": "Human Development, Learning, and Teaching Core Seminar",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "218839",
+      "query": "218839",
+      "code": "EDU H361Y",
+      "title": "Early Childhood Proseminar",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "180929",
+      "query": "180929",
+      "code": "EDU S507",
+      "title": "Interviewing in Qualitative Research",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "218769",
+      "query": "218769",
+      "code": "EDU A313",
+      "title": "Migration and Education",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "226612",
+      "query": "226612",
+      "code": "EDU H610",
+      "title": "Parenting and Child Development across Cultures",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "180895",
+      "query": "180895",
+      "code": "EDU S290",
+      "title": "Applied Causal Inference in Education Research",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "220797",
+      "query": "220797",
+      "code": "EDU T422",
+      "title": "Designing Intercultural Learning Experiences",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "223052",
+      "query": "223052",
+      "code": "EDU BS010B",
+      "title": "Designing Surveys and Questionnaires: Principles and Methods",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "180870",
+      "query": "180870",
+      "code": "EDU S061 1",
+      "title": "Statistical and Psychometric Methods for Educational Measurement",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "233730",
+      "query": "233730",
+      "code": "EDU S442Y",
+      "title": "Doctoral Practicum for Using Artificial Intelligence Tools in Quantitative Educational Research",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "218739",
+      "query": "218739",
+      "code": "EDU T510A",
+      "title": "Social Media, Generative AI, and Youth Well-Being: Learning and Teaching for Digital Thriving",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "219518",
+      "query": "219518",
+      "code": "EDU H503M",
+      "title": "Race, Ethnicity, and Culture: Contemporary Issues in Asian America",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "233543",
+      "query": "233543",
+      "code": "EDU BA030",
+      "title": "How to Make Innovations Stick",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "218672",
+      "query": "218672",
+      "code": "EDU T011",
+      "title": "Helping Others to Make Transformational Change: The Immunity-to-Change Approach",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "226815",
+      "query": "226815",
+      "code": "EDU H518",
+      "title": "Education Across Cultures: School and Family Practices in Western and East Asian Contexts",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "223048",
+      "query": "223048",
+      "code": "EDU BA501 1",
+      "title": "Negotiation Workshop",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "222001",
+      "query": "222001",
+      "code": "EDU S998",
+      "title": "EdLD Leadership Field Seminar",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "217508",
+      "query": "217508",
+      "code": "EDU A410A",
+      "title": "Teaching Histories of Racism and Resistance in the United States",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "205891",
+      "query": "205891",
+      "code": "EDU H610T",
+      "title": "Who am I? Becoming a self-reflective educator through Zen and psychology",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "170010",
+      "query": "170010",
+      "code": "API 120",
+      "title": "Advanced Macroeconomics for the Open Economy II",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "222814",
+      "query": "222814",
+      "code": "IGA 108",
+      "title": "China and the World: Challenges, Competition and Cooperation",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "226817",
+      "query": "226817",
+      "code": "SUP 210",
+      "title": "Policy Responses to Aging and Declining Populations",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "223009",
+      "query": "223009",
+      "code": "MLD 257M",
+      "title": "Why Won’t You Listen to Me? Understanding People, Conflict, and People in Conflict",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "204044",
+      "query": "204044",
+      "code": "MLD 340M",
+      "title": "Power and Influence for Positive Impact",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "226825",
+      "query": "226825",
+      "code": "DPI 681",
+      "title": "Solving Public Problems with Generative AI: Challenges and Opportunities",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "216459",
+      "query": "216459",
+      "code": "MLD 234M",
+      "title": "Conducting Negotiation on the Frontlines: Advanced Techniques for Crisis Situations",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "170402",
+      "query": "170402",
+      "code": "IGA 956Y",
+      "title": "Science, Technology, and Society: Research Seminar (spring)",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "227773",
+      "query": "227773",
+      "code": "SUP 152",
+      "title": "Experiential Learning at the State and Local Level",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "224088",
+      "query": "224088",
+      "code": "DPI 453",
+      "title": "Politics and Policy in South Asia",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "170745",
+      "query": "170745",
+      "code": "DEV 502",
+      "title": "Native Americans in the 21st Century: Nation Building II",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "224231",
+      "query": "224231",
+      "code": "IGA 415M",
+      "title": "Financing the Clean Energy Transition",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "233801",
+      "query": "233801",
+      "code": "DPI 386MG",
+      "title": "Power & Inequality",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "208144",
+      "query": "208144",
+      "code": "IGA 671M",
+      "title": "Policy and Social Innovations for the Changing Arctic",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "207096",
+      "query": "207096",
+      "code": "MLD 103M",
+      "title": "PDIA in Action: Development Through Facilitated Emergence",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "216211",
+      "query": "216211",
+      "code": "DPI 200 A",
+      "title": "Politics and Ethics in Unstable Times",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "217572",
+      "query": "217572",
+      "code": "DPI 207",
+      "title": "Philosophy of Technology: From Marx and Heidegger to AI, Genome Editing, and Geoengineering",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "170528",
+      "query": "170528",
+      "code": "MLD 502",
+      "title": "Developing People",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "207989",
+      "query": "207989",
+      "code": "DPI 678M B",
+      "title": "Product Management and Society: Building Technology in the Public Interest",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "208941",
+      "query": "208941",
+      "code": "IGA 632",
+      "title": "Africa in Global Politics",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "212604",
+      "query": "212604",
+      "code": "SUP 135",
+      "title": "Using Big Data to Solve Economic and Social Problems",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "220578",
+      "query": "220578",
+      "code": "DPI 208",
+      "title": "Moral Practice for Public Leadership",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "170199",
+      "query": "170199",
+      "code": "DPI 563Y",
+      "title": "Integrated Law/Policy Research and Writing (spring)",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "233535",
+      "query": "233535",
+      "code": "IGA 357",
+      "title": "International Human Rights",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "170235",
+      "query": "170235",
+      "code": "DPI 820M B",
+      "title": "Policy Memo Writing for Decision Makers",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "170009",
+      "query": "170009",
+      "code": "API 112",
+      "title": "Microeconomic Theory II",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "170081",
+      "query": "170081",
+      "code": "BGP 100",
+      "title": "The Business-Government Relationship in the United States",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "170031",
+      "query": "170031",
+      "code": "API 202M A",
+      "title": "Empirical Methods II",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "170691",
+      "query": "170691",
+      "code": "DEV 209",
+      "title": "Management, Finance, and Regulation of Public Infrastructure in Developing Countries",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "170018",
+      "query": "170018",
+      "code": "API 135",
+      "title": "Economics of Climate Change and Environmental Policy",
+      "term": "2027 Spring",
+      "school": "HKS",
+      "department": "HKS Government"
+    },
+    {
+      "courseId": "219547",
+      "query": "219547",
+      "code": "PD 530",
+      "title": "Clinical Informatics",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Program in Medical Education"
+    },
+    {
+      "courseId": "225992",
+      "query": "225992",
+      "code": "ELO 703",
+      "title": "Healthcare Transformation Longitudinal Elective",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Program in Medical Education"
+    },
+    {
+      "courseId": "214738",
+      "query": "214738",
+      "code": "HT 199",
+      "title": "Research in Health Sciences and Technology",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Program in Medical Education"
+    },
+    {
+      "courseId": "210990",
+      "query": "210990",
+      "code": "BMI 712",
+      "title": "AI in Medical Imaging",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Biomedical Informatics"
+    },
+    {
+      "courseId": "212960",
+      "query": "212960",
+      "code": "CSO 702",
+      "title": "Clinical Service Operations Skillsets",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Clinical Service Operations"
+    },
+    {
+      "courseId": "210993",
+      "query": "210993",
+      "code": "CI 740",
+      "title": "Leadership and Teamwork",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Clinical Investigation"
+    },
+    {
+      "courseId": "214657",
+      "query": "214657",
+      "code": "BMI 711",
+      "title": "Integrative Analyses for Rare Genetic Disease Diagnostics",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Biomedical Informatics"
+    },
+    {
+      "courseId": "224008",
+      "query": "224008",
+      "code": "BMI 718",
+      "title": "Reading, Writing, and Evaluating Scientific Literature",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Biomedical Informatics"
+    },
+    {
+      "courseId": "225873",
+      "query": "225873",
+      "code": "MMH 716",
+      "title": "Illness Narratives: Dramatic Writing as a Bridge to Empathy",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Media, Medicine, and Health"
+    },
+    {
+      "courseId": "208195",
+      "query": "208195",
+      "code": "BMI 702",
+      "title": "Foundations of AI in Medicine",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Biomedical Informatics"
+    },
+    {
+      "courseId": "210986",
+      "query": "210986",
+      "code": "BETH 732",
+      "title": "Clinical Ethics Practice",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Bioethics"
+    },
+    {
+      "courseId": "218526",
+      "query": "218526",
+      "code": "CSO 714",
+      "title": "Value Based Healthcare and Population Management",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Clinical Service Operations"
+    },
+    {
+      "courseId": "211340",
+      "query": "211340",
+      "code": "MEDED 704",
+      "title": "Teaching Practicum: From Theory to Application",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Medical Education"
+    },
+    {
+      "courseId": "210949",
+      "query": "210949",
+      "code": "MEDED 700",
+      "title": "Independent Study",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Medical Education"
+    },
+    {
+      "courseId": "218487",
+      "query": "218487",
+      "code": "CSO 712",
+      "title": "Healthcare Industry Leadership Skillsets",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Clinical Service Operations"
+    },
+    {
+      "courseId": "227733",
+      "query": "227733",
+      "code": "TSCI 721",
+      "title": "Thesis course",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Therapeutic Sciences"
+    },
+    {
+      "courseId": "230418",
+      "query": "230418",
+      "code": "SOC 351",
+      "title": "HST Step 2 Prep",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Program in Medical Education"
+    },
+    {
+      "courseId": "208186",
+      "query": "208186",
+      "code": "BETH 706F",
+      "title": "Health Law, Policy and Bioethics",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Bioethics"
+    },
+    {
+      "courseId": "217950",
+      "query": "217950",
+      "code": "AISC 602",
+      "title": "Regenerative Biomedicine",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Program in Medical Education"
+    },
+    {
+      "courseId": "210934",
+      "query": "210934",
+      "code": "CI 706",
+      "title": "Mentored Research Experience",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Clinical Investigation"
+    },
+    {
+      "courseId": "217956",
+      "query": "217956",
+      "code": "PWY 220",
+      "title": "Essentials of the Profession II",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Program in Medical Education"
+    },
+    {
+      "courseId": "212737",
+      "query": "212737",
+      "code": "CI 732B",
+      "title": "Clinical Data Science: Comparative Effectiveness Research II (B)",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Clinical Investigation"
+    },
+    {
+      "courseId": "221609",
+      "query": "221609",
+      "code": "HT 700M",
+      "title": "Psychopathology and Intro to Clinical Psychiatry",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Program in Medical Education"
+    },
+    {
+      "courseId": "210903",
+      "query": "210903",
+      "code": "HQS 704",
+      "title": "Leadership and Teamwork",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Healthcare Quality and Safety"
+    },
+    {
+      "courseId": "210904",
+      "query": "210904",
+      "code": "HQS 705",
+      "title": "Patient Engagement in QI and Safety",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Healthcare Quality and Safety"
+    },
+    {
+      "courseId": "222190",
+      "query": "222190",
+      "code": "HQS 730",
+      "title": "Integrating Quality, Safety, and Health Equity",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Healthcare Quality and Safety"
+    },
+    {
+      "courseId": "211004",
+      "query": "211004",
+      "code": "ME 550M",
+      "title": "Core Clerkship Medicine II",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Program in Medical Education"
+    },
+    {
+      "courseId": "220534",
+      "query": "220534",
+      "code": "MMH 750",
+      "title": "Media, Medicine, and Health Capstone Course",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Media, Medicine, and Health"
+    },
+    {
+      "courseId": "220033",
+      "query": "220033",
+      "code": "NCE 512",
+      "title": "Big Data and Machine Learning in Healthcare Applications",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Program in Medical Education"
+    },
+    {
+      "courseId": "210938",
+      "query": "210938",
+      "code": "CI 722",
+      "title": "Clinical Data Science: Comparative Effectiveness Research I",
+      "term": "2027 Spring",
+      "school": "HMS",
+      "department": "Clinical Investigation"
+    },
+    {
+      "courseId": "191148",
+      "query": "191148",
+      "code": "SBS 500",
+      "title": "Developing a Research Protocol",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Social & Behavioral Sciences"
+    },
+    {
+      "courseId": "233967",
+      "query": "233967",
+      "code": "NUT 224",
+      "title": "The Application of AI in Nutrition Research and Practice",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Nutrition"
+    },
+    {
+      "courseId": "190402",
+      "query": "190402",
+      "code": "GHP 255",
+      "title": "HIV Interventions: Rationale, Design, and Evaluation",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Global Health & Population"
+    },
+    {
+      "courseId": "190025",
+      "query": "190025",
+      "code": "BST 210",
+      "title": "Applied Regression Analysis",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Biostatistics"
+    },
+    {
+      "courseId": "190290",
+      "query": "190290",
+      "code": "EPI 223",
+      "title": "Cardiovascular Epidemiology I",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Epidemiology"
+    },
+    {
+      "courseId": "190563",
+      "query": "190563",
+      "code": "HPM 245",
+      "title": "Meta-Leadership: Preparing to Lead in Public Health and Health Care",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Health Policy & Management"
+    },
+    {
+      "courseId": "190644",
+      "query": "190644",
+      "code": "HPM 539",
+      "title": "Management Science for a New Era",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Health Policy & Management"
+    },
+    {
+      "courseId": "233955",
+      "query": "233955",
+      "code": "HPM 584",
+      "title": "Being Human I",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Health Policy & Management"
+    },
+    {
+      "courseId": "214541",
+      "query": "214541",
+      "code": "GHP 209",
+      "title": "Early Childhood Development in Global Contexts",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Global Health & Population"
+    },
+    {
+      "courseId": "190648",
+      "query": "190648",
+      "code": "HPM 543",
+      "title": "Quantitative Methods for Policy Evaluation",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Health Policy & Management"
+    },
+    {
+      "courseId": "213497",
+      "query": "213497",
+      "code": "HCM 731.2",
+      "title": "Competitive Strategy Determination",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Health Policy & Management"
+    },
+    {
+      "courseId": "224659",
+      "query": "224659",
+      "code": "RDS 203",
+      "title": "Advanced Computational Methods for Disease Modelling",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Health Policy & Management"
+    },
+    {
+      "courseId": "190565",
+      "query": "190565",
+      "code": "HPM 247",
+      "title": "Political Analysis and Strategy for U.S. Health Policy",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Health Policy & Management"
+    },
+    {
+      "courseId": "218173",
+      "query": "218173",
+      "code": "GHP 569",
+      "title": "Decolonizing Global Health",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Global Health & Population"
+    },
+    {
+      "courseId": "222092",
+      "query": "222092",
+      "code": "ID 276",
+      "title": "Introduction to Nutrition Science",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "HSPH Interdepartmental"
+    },
+    {
+      "courseId": "205526",
+      "query": "205526",
+      "code": "DRPH 270",
+      "title": "Strategic Management in Global Settings",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Doctor of Public Health"
+    },
+    {
+      "courseId": "190625",
+      "query": "190625",
+      "code": "HPM 516",
+      "title": "Improving the Quality and Equity of Healthcare in the U.S.",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Health Policy & Management"
+    },
+    {
+      "courseId": "190650",
+      "query": "190650",
+      "code": "HPM 545",
+      "title": "Economics of Health Care: Public vs. Market Resolutions",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Health Policy & Management"
+    },
+    {
+      "courseId": "190050",
+      "query": "190050",
+      "code": "BST 233",
+      "title": "Methods II",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Biostatistics"
+    },
+    {
+      "courseId": "207083",
+      "query": "207083",
+      "code": "EH 550",
+      "title": "Special Topics in Env. Health: From Climate Events to Health Evidence: Research Methods in Practice",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Environmental Health"
+    },
+    {
+      "courseId": "217853",
+      "query": "217853",
+      "code": "HPM 523",
+      "title": "Homelessness and Health: Lessons from Health Care, Public Health, and Research",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Health Policy & Management"
+    },
+    {
+      "courseId": "227772",
+      "query": "227772",
+      "code": "ID 237",
+      "title": "Resilient Health Systems in Low- and Middle-Income Countries",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "HSPH Interdepartmental"
+    },
+    {
+      "courseId": "190324",
+      "query": "190324",
+      "code": "EPI 271",
+      "title": "Propensity Score Analysis: Theoretical & Practical Considerations",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Epidemiology"
+    },
+    {
+      "courseId": "220094",
+      "query": "220094",
+      "code": "EPI 205.1",
+      "title": "Practice of Epidemiology",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Epidemiology"
+    },
+    {
+      "courseId": "206904",
+      "query": "206904",
+      "code": "HPM 503",
+      "title": "Understanding Public Health Leadership: From Frameworks to Practice",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Health Policy & Management"
+    },
+    {
+      "courseId": "221626",
+      "query": "221626",
+      "code": "ID 273",
+      "title": "Innovation and Entrepreneurship in Health Care",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "HSPH Interdepartmental"
+    },
+    {
+      "courseId": "211164",
+      "query": "211164",
+      "code": "GHP 202",
+      "title": "Comparative Health Systems I",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Global Health & Population"
+    },
+    {
+      "courseId": "216216",
+      "query": "216216",
+      "code": "GHP 292",
+      "title": "Research Methods for Health System Analysis",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Global Health & Population"
+    },
+    {
+      "courseId": "191280",
+      "query": "191280",
+      "code": "WGH 220",
+      "title": "Sexual Health & Well-being Across Populations & Contexts",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Social & Behavioral Sciences"
+    },
+    {
+      "courseId": "220600",
+      "query": "220600",
+      "code": "SBS 523",
+      "title": "Pragmatic Intervention Evaluation",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Social & Behavioral Sciences"
+    }
+  ]
+}

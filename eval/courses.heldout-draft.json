@@ -1,0 +1,269 @@
+{
+  "set": "heldout-draft",
+  "heldOut": true,
+  "note": "Stratified random sample drawn 2026-12-02: 3 per department from 10 FAS departments (30 courses), Lecture and Seminar courses listed for 2027 Spring, seed 1. Development courses excluded.",
+  "drawn": {
+    "term": "2027 Spring",
+    "components": [
+      "Lecture",
+      "Seminar"
+    ],
+    "seed": 1,
+    "perDepartment": 3,
+    "population": {
+      "Biostatistics": 8,
+      "Economics": 68,
+      "First Year Seminar Program": 32,
+      "Government": 51,
+      "History of Science": 10,
+      "Linguistics": 13,
+      "Religion, The Study of": 27,
+      "Romance Languages & Lit": 34,
+      "Statistics": 20,
+      "Theater, Dance & Media": 6
+    },
+    "skippedDepartments": []
+  },
+  "courses": [
+    {
+      "courseId": "119849",
+      "query": "119849",
+      "code": "BIOSTAT 244",
+      "title": "Analysis of Failure Time Data",
+      "term": "2027 Spring",
+      "department": "Biostatistics"
+    },
+    {
+      "courseId": "119855",
+      "query": "119855",
+      "code": "BIOSTAT 241",
+      "title": "Statistical Inference II",
+      "term": "2027 Spring",
+      "department": "Biostatistics"
+    },
+    {
+      "courseId": "119847",
+      "query": "119847",
+      "code": "BIOSTAT 233",
+      "title": "Methods II",
+      "term": "2027 Spring",
+      "department": "Biostatistics"
+    },
+    {
+      "courseId": "233733",
+      "query": "233733",
+      "code": "ECON 2062",
+      "title": "Advanced Decision Theory",
+      "term": "2027 Spring",
+      "department": "Economics"
+    },
+    {
+      "courseId": "109894",
+      "query": "109894",
+      "code": "ECON 10B",
+      "title": "Principles of Economics (Macroeconomics)",
+      "term": "2027 Spring",
+      "department": "Economics"
+    },
+    {
+      "courseId": "110708",
+      "query": "110708",
+      "code": "ECON 2060",
+      "title": "Contract Theory",
+      "term": "2027 Spring",
+      "department": "Economics"
+    },
+    {
+      "courseId": "117972",
+      "query": "117972",
+      "code": "FYSEMR 23S",
+      "title": "The Seven Sins of Memory",
+      "term": "2027 Spring",
+      "department": "First Year Seminar Program"
+    },
+    {
+      "courseId": "160215",
+      "query": "160215",
+      "code": "FYSEMR 23H",
+      "title": "Anatomy and Ethical Transgressions in National Socialist (Nazi) Germany",
+      "term": "2027 Spring",
+      "department": "First Year Seminar Program"
+    },
+    {
+      "courseId": "233470",
+      "query": "233470",
+      "code": "FYSEMR 68O",
+      "title": "What is Sacrifice?",
+      "term": "2027 Spring",
+      "department": "First Year Seminar Program"
+    },
+    {
+      "courseId": "125570",
+      "query": "125570",
+      "code": "GOV 1094",
+      "title": "The Jewish Political Tradition",
+      "term": "2027 Spring",
+      "department": "Government"
+    },
+    {
+      "courseId": "108639",
+      "query": "108639",
+      "code": "GOV 92R",
+      "title": "Faculty Research Assistant",
+      "term": "2027 Spring",
+      "department": "Government"
+    },
+    {
+      "courseId": "108285",
+      "query": "108285",
+      "code": "GOV 63",
+      "title": "Political Theory: Methods and Resources",
+      "term": "2027 Spring",
+      "department": "Government"
+    },
+    {
+      "courseId": "226376",
+      "query": "226376",
+      "code": "HISTSCI 101",
+      "title": "Making the World: An Introduction to the History of Technology",
+      "term": "2027 Spring",
+      "department": "History of Science"
+    },
+    {
+      "courseId": "233143",
+      "query": "233143",
+      "code": "HISTSCI 1450",
+      "title": "The Mind Has No Sex: The History of Women in Science in the US",
+      "term": "2027 Spring",
+      "department": "History of Science"
+    },
+    {
+      "courseId": "233796",
+      "query": "233796",
+      "code": "HISTSCI 1881",
+      "title": "Essential Works in the Historical and Social Study of Science",
+      "term": "2027 Spring",
+      "department": "History of Science"
+    },
+    {
+      "courseId": "113738",
+      "query": "113738",
+      "code": "LING 173",
+      "title": "Structure of the Japanese Language",
+      "term": "2027 Spring",
+      "department": "Linguistics"
+    },
+    {
+      "courseId": "139458",
+      "query": "139458",
+      "code": "LING 210",
+      "title": "Topics in Morphology",
+      "term": "2027 Spring",
+      "department": "Linguistics"
+    },
+    {
+      "courseId": "125790",
+      "query": "125790",
+      "code": "LING 104",
+      "title": "Word Structure",
+      "term": "2027 Spring",
+      "department": "Linguistics"
+    },
+    {
+      "courseId": "233894",
+      "query": "233894",
+      "code": "RELIGION 1311",
+      "title": "Mathematics, Music, and Metempsychosis: Pythagoras and Pythagoreanism",
+      "term": "2027 Spring",
+      "department": "Religion, The Study of"
+    },
+    {
+      "courseId": "233918",
+      "query": "233918",
+      "code": "RELIGION 182",
+      "title": "Religion, State, and the Rule of Law in Modern Iran",
+      "term": "2027 Spring",
+      "department": "Religion, The Study of"
+    },
+    {
+      "courseId": "111138",
+      "query": "111138",
+      "code": "RELIGION 1400",
+      "title": "Introduction to the New Testament",
+      "term": "2027 Spring",
+      "department": "Religion, The Study of"
+    },
+    {
+      "courseId": "220528",
+      "query": "220528",
+      "code": "FRENCH 64",
+      "title": "Exploring French Language in North America through Text, Image, and Culture",
+      "term": "2027 Spring",
+      "department": "Romance Languages & Lit"
+    },
+    {
+      "courseId": "127556",
+      "query": "127556",
+      "code": "SPANSH 109",
+      "title": "Displacing Spain: Translating Transatlantic Poetry on 20th- and 21st-Century Spain",
+      "term": "2027 Spring",
+      "department": "Romance Languages & Lit"
+    },
+    {
+      "courseId": "124332",
+      "query": "124332",
+      "code": "FRENCH 15",
+      "title": "Intensive Beginning French: Parisian Culture & Life",
+      "term": "2027 Spring",
+      "department": "Romance Languages & Lit"
+    },
+    {
+      "courseId": "223995",
+      "query": "223995",
+      "code": "STAT 106",
+      "title": "Introduction to Data Science for Sports Analytics",
+      "term": "2027 Spring",
+      "department": "Statistics"
+    },
+    {
+      "courseId": "112121",
+      "query": "112121",
+      "code": "STAT 160",
+      "title": "Introduction to Survey Sampling and Estimation",
+      "term": "2027 Spring",
+      "department": "Statistics"
+    },
+    {
+      "courseId": "219700",
+      "query": "219700",
+      "code": "STAT 288",
+      "title": "Deep Statistics: AI and Earth Observations for Sustainable Development",
+      "term": "2027 Spring",
+      "department": "Statistics"
+    },
+    {
+      "courseId": "216360",
+      "query": "216360",
+      "code": "TDM 174B",
+      "title": "Creative Producing: How to Resource Artistic Vision",
+      "term": "2027 Spring",
+      "department": "Theater, Dance & Media"
+    },
+    {
+      "courseId": "222193",
+      "query": "222193",
+      "code": "TDM 194S",
+      "title": "The Show-Tune Canon Meets the No-Show Songbook",
+      "term": "2027 Spring",
+      "department": "Theater, Dance & Media"
+    },
+    {
+      "courseId": "233851",
+      "query": "233851",
+      "code": "TDM 137AI",
+      "title": "Building a Character: AI Humanities Lab",
+      "term": "2027 Spring",
+      "department": "Theater, Dance & Media"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>CourseLens</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --accent: #a51c30;
+        --text: #262626;
+        --soft: #6b6b6b;
+        --line: #e5e5e5;
+        --bg: #fff;
+        --field: #fff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root { --accent: #d4606e; --text: #ececec; --soft: #a3a3a3; --line: #404040; --bg: #262626; --field: #1f1f1f; }
+      }
+      * { box-sizing: border-box; }
+      body { width: 320px; margin: 0; padding: 14px 16px 16px; background: var(--bg); color: var(--text); font: 13px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+      h1 { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 15px; }
+      h1 img { width: 20px; height: 20px; }
+      .lede { margin: 4px 0 12px; color: var(--soft); }
+      fieldset { margin: 0 0 12px; padding: 0; border: 0; }
+      legend, .field-label { padding: 0; margin-bottom: 4px; font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--soft); }
+      label.choice { display: flex; align-items: center; gap: 8px; padding: 3px 0; cursor: pointer; }
+      input[type="radio"] { accent-color: var(--accent); margin: 0; }
+      label.field { display: block; margin-top: 8px; }
+      input[type="text"], input[type="password"], select { width: 100%; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--field); color: var(--text); font: inherit; }
+      input:focus-visible, select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+      .status { display: flex; align-items: flex-start; gap: 8px; margin-top: 8px; padding: 8px 10px; border-radius: 8px; background: color-mix(in srgb, var(--accent) 8%, transparent); }
+      .dot { flex: none; width: 8px; height: 8px; margin-top: 5px; border-radius: 50%; background: var(--soft); }
+      .dot.ok { background: #2e9e5b; }
+      .dot.bad { background: #d14343; }
+      code { padding: 1px 4px; border-radius: 4px; background: color-mix(in srgb, var(--text) 10%, transparent); font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+      button { flex: none; padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--field); color: var(--text); font: inherit; cursor: pointer; }
+      button:hover { border-color: var(--accent); color: var(--accent); }
+      [hidden] { display: none !important; }
+      .hint { margin: 4px 0 0; font-size: 12px; color: var(--soft); }
+      .hint a { color: var(--accent); }
+      label.check { display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; cursor: pointer; }
+      input[type="checkbox"] { accent-color: var(--accent); margin: 3px 0 0; flex: none; }
+      .key-row { display: flex; gap: 6px; }
+      .key-row input { flex: 1; min-width: 0; }
+      /* Opened as a page in a tab (from the panel's "Open settings", or on first install). */
+      html.in-tab { background: color-mix(in srgb, var(--text) 5%, var(--bg)); min-height: 100%; }
+      html.in-tab body { width: 400px; margin: 48px auto; padding: 22px 24px 24px; border: 1px solid var(--line); border-radius: 12px; }
+    </style>
+  </head>
+  <body>
+    <h1><img src="icons/icon48.png" alt="" />CourseLens</h1>
+    <p class="lede">On my.harvard course search, click the magnifier on a course to summarize its Q Reports.</p>
+
+    <fieldset>
+      <legend>Summaries written by</legend>
+      <label class="choice"><input type="radio" name="provider" value="course-api" /> Course model API (api.cs2680.com)</label>
+      <label class="choice"><input type="radio" name="provider" value="claude-cli" /> Claude, through the local bridge</label>
+      <label class="choice"><input type="radio" name="provider" value="openai" /> OpenAI API</label>
+
+      <div id="course-settings" hidden>
+        <label class="field">
+          <span class="field-label">Course API key</span>
+          <span class="key-row">
+            <input type="password" id="courseApiKey" placeholder="Paste your key" spellcheck="false" autocomplete="off" />
+            <button type="button" id="course-check">Check</button>
+          </span>
+        </label>
+        <div class="status" role="status">
+          <span class="dot" id="course-dot"></span>
+          <span id="course-status">No key yet.</span>
+        </div>
+        <label class="field">
+          <span class="field-label">Model</span>
+          <select id="courseApiModel"></select>
+        </label>
+        <label class="field" id="course-other" hidden>
+          <span class="field-label">Model id</span>
+          <input type="text" id="courseApiOther" placeholder="an id the course API lists" spellcheck="false" autocomplete="off" />
+        </label>
+        <p class="hint" id="course-model-hint">Measured on 110 courses: share of claims supported by the Q Report · time to write a summary · cost of one summary.</p>
+        <label class="check">
+          <input type="checkbox" id="courseApiSyllabus" />
+          <span>Also read the syllabus for the grading breakdown. This sends the syllabus text to the course API.</span>
+        </label>
+        <p class="hint">The key is stored only in this browser and sent only to api.cs2680.com. Keys and usage: <a href="https://api.cs2680.com/dashboard" target="_blank" rel="noopener noreferrer">course API dashboard</a>.</p>
+      </div>
+
+      <div id="claude-settings" hidden>
+        <label class="field">
+          <span class="field-label">Bridge address</span>
+          <input type="text" id="bridgeUrl" spellcheck="false" autocomplete="off" />
+        </label>
+        <div class="status" role="status">
+          <span class="dot" id="bridge-dot"></span>
+          <span id="bridge-status">Checking the bridge…</span>
+        </div>
+      </div>
+
+      <div id="openai-settings" hidden>
+        <label class="field">
+          <span class="field-label">API key</span>
+          <input type="password" id="openaiApiKey" placeholder="sk-…" spellcheck="false" autocomplete="off" />
+        </label>
+        <label class="field">
+          <span class="field-label">Model</span>
+          <input type="text" id="openaiModel" spellcheck="false" autocomplete="off" />
+        </label>
+        <p class="hint">The key is stored only in this browser and sent only to api.openai.com.</p>
+      </div>
+    </fieldset>
+
+    <label class="field" style="margin: 0 0 12px">
+      <span class="field-label">Summary language</span>
+      <select id="language">
+        <option value="en">English</option>
+        <option value="zh">中文</option>
+      </select>
+    </label>
+
+    <div class="row">
+      <span id="cache-count">No saved summaries</span>
+      <button type="button" id="clear-cache">Clear</button>
+    </div>
+
+    <script src="lib/models.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

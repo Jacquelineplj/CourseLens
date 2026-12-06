@@ -1,0 +1,27 @@
+{
+  "name": "courselens",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Chrome extension that summarizes Harvard Q Reports inside my.harvard course search, with the evaluation that measures it.",
+  "scripts": {
+    "test": "node --test dev/test.mjs eval/test.mjs",
+    "verify": "node figures/verify.mjs",
+    "figures": "node figures/make-figures.mjs",
+    "reproduce": "npm run verify && npm run figures",
+    "poster": "npm --prefix poster/src install && npm --prefix poster/src run poster",
+    "bridge": "node server/server.mjs",
+    "browser": "node dev/launch.mjs",
+    "eval": "node eval/harness.mjs",
+    "bench": "node eval/api-bench.mjs",
+    "export-courses": "node eval/export-courses.mjs",
+    "vendor": "cp node_modules/pdfjs-dist/build/pdf.min.mjs node_modules/pdfjs-dist/build/pdf.worker.min.mjs extension/vendor/ && cp node_modules/pdfjs-dist/LICENSE extension/vendor/pdfjs-LICENSE"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^6.5.438",
+    "playwright-core": "^1.56.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

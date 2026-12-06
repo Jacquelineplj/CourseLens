@@ -1,0 +1,16 @@
+{
+  "name": "courselens-poster",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generator of the CourseLens poster (36 x 24 in): one layout description -> PPTX, PDF and PNG.",
+  "scripts": {
+    "build": "node build.mjs",
+    "render": "node render.mjs",
+    "poster": "node build.mjs && node render.mjs"
+  },
+  "dependencies": {
+    "@ibm/plex-sans": "^2.0.0",
+    "fontkit": "^3.0.0",
+    "pptxgenjs": "^4.0.1"
+  }
+}

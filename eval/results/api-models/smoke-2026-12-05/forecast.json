@@ -1,0 +1,66 @@
+{
+  "target": "eval/runs/school-sample-2-v4",
+  "courses": 110,
+  "basedOn": "smoke-2026-12-05",
+  "models": [
+    {
+      "model": "GPT-5.6 Luna",
+      "tokensPerInputChar": 0.22414910310692193,
+      "inputTokens": 465649,
+      "outputTokens": 48386,
+      "costUsd": 0.1511933728272495,
+      "minutes": 8.5504375
+    },
+    {
+      "model": "GPT-5.6 Terra",
+      "tokensPerInputChar": 0.22414910310692193,
+      "inputTokens": 465649,
+      "outputTokens": 53185,
+      "costUsd": 1.5695187282724954,
+      "minutes": 11.458791666666666
+    },
+    {
+      "model": "Claude Sonnet 5",
+      "tokensPerInputChar": 0.32767239786504837,
+      "inputTokens": 680710,
+      "outputTokens": 60665,
+      "costUsd": 1.9680691767528646,
+      "minutes": 16.096666666666668
+    },
+    {
+      "model": "Claude Opus 5",
+      "tokensPerInputChar": 0.32767239786504837,
+      "inputTokens": 680710,
+      "outputTokens": 59276,
+      "costUsd": 4.885454191882161,
+      "minutes": 17.988895833333334
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "tokensPerInputChar": 0.22414910310692193,
+      "inputTokens": 465649,
+      "outputTokens": 29301,
+      "costUsd": 1.457135910340619,
+      "minutes": 8.4734375
+    },
+    {
+      "model": "Claude Haiku 4.5",
+      "tokensPerInputChar": 0.24069992271079524,
+      "inputTokens": 500032,
+      "outputTokens": 51535,
+      "costUsd": 0.7577071857387104,
+      "minutes": 10.779541666666667
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "tokensPerInputChar": 0.23870653783397655,
+      "inputTokens": 495891,
+      "outputTokens": 39848,
+      "costUsd": 0.5213464575413576,
+      "minutes": 9.035125
+    }
+  ],
+  "totalCostUsd": 11.310425023355455,
+  "sequentialMinutes": 82.38289583333332,
+  "perModelLaneMinutes": 17.988895833333334
+}

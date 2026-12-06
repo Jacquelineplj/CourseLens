@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504pt" height="286pt" viewBox="0 0 504 286" font-family="'IBM Plex Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif" role="img">
+<title>Time saved with CourseLens, by school</title>
+<desc>Median share of time saved against reading every comment, for CourseLens with each of 7 language models, for the courses of each school whose Q Reports hold written comments: Education (25 courses), Arts &amp; Sciences (19 courses), Public Health (28 courses).</desc>
+<defs>
+<pattern id="hatch-a" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(45)"><rect width="4" height="4" fill="#D6D3D0"/><line x1="0" y1="0" x2="0" y2="4" stroke="#5F5B58" stroke-width="1.3"/></pattern>
+<pattern id="hatch-b" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(135)"><rect width="3" height="3" fill="#fff"/><line x1="0" y1="0" x2="0" y2="3" stroke="#1E1E1E" stroke-width="1.5"/></pattern>
+</defs>
+<rect width="504" height="286" fill="#fff"/>
+<text x="8" y="15" font-size="10.5" font-weight="700" fill="#1E1E1E">Time saved with CourseLens, by school</text>
+<text x="8" y="28" font-size="9" fill="#5F5B58">Schools differ in how much students write: the time saved follows the length of the reports</text>
+<g transform="translate(8 38)"><rect width="14" height="8" rx="1.5" fill="#A51C30"/></g>
+<text x="27" y="45" font-size="8" fill="#1E1E1E">CourseLens: median time saved in the group (left of 0: slower than reading the comments)</text>
+<text x="8" y="89.6" font-size="9" fill="#1E1E1E">GPT-6.2 Sol</text>
+<text x="8" y="106.6" font-size="9" fill="#1E1E1E">GPT-5.6 Terra</text>
+<text x="8" y="123.6" font-size="9" fill="#1E1E1E">GPT-5.6 Luna</text>
+<text x="8" y="140.6" font-size="9" fill="#1E1E1E">Claude Opus 5</text>
+<text x="8" y="157.6" font-size="9" fill="#1E1E1E">Gemini 3.8 Flash</text>
+<text x="8" y="174.6" font-size="9" fill="#1E1E1E">Claude Sonnet 5</text>
+<text x="8" y="191.6" font-size="9" fill="#1E1E1E">Claude Haiku 4.5 †</text>
+<text x="112" y="59" font-size="9" font-weight="700" fill="#1E1E1E">a</text>
+<text x="122" y="59" font-size="9" font-weight="700" fill="#1E1E1E">Education · n = 25</text>
+<text x="122" y="70.5" font-size="8" fill="#5F5B58">manual reading: 9 min</text>
+<line x1="112" y1="78" x2="112" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="112" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">−100</text>
+<line x1="137" y1="78" x2="137" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="137" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">−50</text>
+<line x1="162" y1="78" x2="162" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="162" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">0</text>
+<line x1="187" y1="78" x2="187" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="187" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">50</text>
+<line x1="212" y1="78" x2="212" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="212" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">100</text>
+<line x1="112" y1="197" x2="212" y2="197" stroke="#8C8885" stroke-width="0.7"/>
+<text x="162" y="220" font-size="8.5" text-anchor="middle" fill="#1E1E1E">Time saved (%)</text>
+<line x1="162" y1="78" x2="162" y2="197" stroke="#8C8885" stroke-width="0.9"/>
+<path d="M162 82h43.45a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-43.45z" fill="#A51C30"><title>GPT-6.2 Sol, Education: 91% of the time saved</title></path>
+<text x="211.45" y="89.5" font-size="8.5" font-weight="700" fill="#1E1E1E">91</text>
+<path d="M162 99h42.05a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-42.05z" fill="#A51C30"><title>GPT-5.6 Terra, Education: 88% of the time saved</title></path>
+<text x="210.05" y="106.5" font-size="8.5" fill="#1E1E1E">88</text>
+<path d="M162 116h41.9a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-41.9z" fill="#A51C30"><title>GPT-5.6 Luna, Education: 88% of the time saved</title></path>
+<text x="209.9" y="123.5" font-size="8.5" fill="#1E1E1E">88</text>
+<path d="M162 133h41.7a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-41.7z" fill="#A51C30"><title>Claude Opus 5, Education: 87% of the time saved</title></path>
+<text x="209.7" y="140.5" font-size="8.5" fill="#1E1E1E">87</text>
+<path d="M162 150h42.1a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-42.1z" fill="#A51C30"><title>Gemini 3.8 Flash, Education: 88% of the time saved</title></path>
+<text x="210.1" y="157.5" font-size="8.5" fill="#1E1E1E">88</text>
+<path d="M162 167h41.85a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-41.85z" fill="#A51C30"><title>Claude Sonnet 5, Education: 88% of the time saved</title></path>
+<text x="209.85" y="174.5" font-size="8.5" fill="#1E1E1E">88</text>
+<path d="M162 184h41.3a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-41.3z" fill="#A51C30"><title>Claude Haiku 4.5 †, Education: 87% of the time saved</title></path>
+<text x="209.3" y="191.5" font-size="8.5" fill="#1E1E1E">87</text>
+<text x="244" y="59" font-size="9" font-weight="700" fill="#1E1E1E">b</text>
+<text x="254" y="59" font-size="9" font-weight="700" fill="#1E1E1E">Arts &amp; Sciences · n = 19</text>
+<text x="254" y="70.5" font-size="8" fill="#5F5B58">manual reading: 2.0 min</text>
+<line x1="244" y1="78" x2="244" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="244" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">−100</text>
+<line x1="269" y1="78" x2="269" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="269" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">−50</text>
+<line x1="294" y1="78" x2="294" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="294" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">0</text>
+<line x1="319" y1="78" x2="319" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="319" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">50</text>
+<line x1="344" y1="78" x2="344" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="344" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">100</text>
+<line x1="244" y1="197" x2="344" y2="197" stroke="#8C8885" stroke-width="0.7"/>
+<text x="294" y="220" font-size="8.5" text-anchor="middle" fill="#1E1E1E">Time saved (%)</text>
+<line x1="294" y1="78" x2="294" y2="197" stroke="#8C8885" stroke-width="0.9"/>
+<path d="M294 82h31.3a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-31.3z" fill="#A51C30"><title>GPT-6.2 Sol, Arts &amp; Sciences: 67% of the time saved</title></path>
+<text x="331.3" y="89.5" font-size="8.5" font-weight="700" fill="#1E1E1E">67</text>
+<path d="M294 99h25.15a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-25.15z" fill="#A51C30"><title>GPT-5.6 Terra, Arts &amp; Sciences: 54% of the time saved</title></path>
+<text x="325.15" y="106.5" font-size="8.5" fill="#1E1E1E">54</text>
+<path d="M294 116h23.95a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-23.95z" fill="#A51C30"><title>GPT-5.6 Luna, Arts &amp; Sciences: 52% of the time saved</title></path>
+<text x="323.95" y="123.5" font-size="8.5" fill="#1E1E1E">52</text>
+<path d="M294 133h22.3a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-22.3z" fill="#A51C30"><title>Claude Opus 5, Arts &amp; Sciences: 49% of the time saved</title></path>
+<text x="322.3" y="140.5" font-size="8.5" fill="#1E1E1E">49</text>
+<path d="M294 150h25.65a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-25.65z" fill="#A51C30"><title>Gemini 3.8 Flash, Arts &amp; Sciences: 55% of the time saved</title></path>
+<text x="325.65" y="157.5" font-size="8.5" fill="#1E1E1E">55</text>
+<path d="M294 167h25.7a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-25.7z" fill="#A51C30"><title>Claude Sonnet 5, Arts &amp; Sciences: 55% of the time saved</title></path>
+<text x="325.7" y="174.5" font-size="8.5" fill="#1E1E1E">55</text>
+<path d="M294 184h21.15a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-21.15z" fill="#A51C30"><title>Claude Haiku 4.5 †, Arts &amp; Sciences: 46% of the time saved</title></path>
+<text x="321.15" y="191.5" font-size="8.5" fill="#1E1E1E">46</text>
+<text x="376" y="59" font-size="9" font-weight="700" fill="#1E1E1E">c</text>
+<text x="386" y="59" font-size="9" font-weight="700" fill="#1E1E1E">Public Health · n = 28</text>
+<text x="386" y="70.5" font-size="8" fill="#5F5B58">manual reading: 37 s</text>
+<line x1="376" y1="78" x2="376" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="376" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">−100</text>
+<line x1="401" y1="78" x2="401" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="401" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">−50</text>
+<line x1="426" y1="78" x2="426" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="426" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">0</text>
+<line x1="451" y1="78" x2="451" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="451" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">50</text>
+<line x1="476" y1="78" x2="476" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="476" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">100</text>
+<line x1="376" y1="197" x2="476" y2="197" stroke="#8C8885" stroke-width="0.7"/>
+<text x="426" y="220" font-size="8.5" text-anchor="middle" fill="#1E1E1E">Time saved (%)</text>
+<line x1="426" y1="78" x2="426" y2="197" stroke="#8C8885" stroke-width="0.9"/>
+<path d="M426 82h13.1a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-13.1z" fill="#A51C30"><title>GPT-6.2 Sol, Public Health: 30% of the time saved</title></path>
+<text x="445.1" y="89.5" font-size="8.5" font-weight="700" fill="#1E1E1E">30</text>
+<path d="M426 99h-1a1 1 0 0 0 -1 1v7a1 1 0 0 0 1 1h1z" fill="#A51C30"><title>GPT-5.6 Terra, Public Health: −4% of the time saved</title></path>
+<text x="420" y="106.5" font-size="8.5" text-anchor="end" fill="#1E1E1E">−4</text>
+<path d="M426 116h-1.75a1.75 1.75 0 0 0 -1.75 1.75v5.5a1.75 1.75 0 0 0 1.75 1.75h1.75z" fill="#A51C30"><title>GPT-5.6 Luna, Public Health: −7% of the time saved</title></path>
+<text x="418.5" y="123.5" font-size="8.5" text-anchor="end" fill="#1E1E1E">−7</text>
+<path d="M426 133h-8.3a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h8.3z" fill="#A51C30"><title>Claude Opus 5, Public Health: −21% of the time saved</title></path>
+<text x="411.7" y="140.5" font-size="8.5" text-anchor="end" fill="#1E1E1E">−21</text>
+<path d="M426 150h-2a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h2z" fill="#A51C30"><title>Gemini 3.8 Flash, Public Health: −8% of the time saved</title></path>
+<text x="418" y="157.5" font-size="8.5" text-anchor="end" fill="#1E1E1E">−8</text>
+<path d="M426 167h-9.35a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h9.35z" fill="#A51C30"><title>Claude Sonnet 5, Public Health: −23% of the time saved</title></path>
+<text x="410.65" y="174.5" font-size="8.5" text-anchor="end" fill="#1E1E1E">−23</text>
+<path d="M426 184h-3.1a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h3.1z" fill="#A51C30"><title>Claude Haiku 4.5 †, Public Health: −10% of the time saved</title></path>
+<text x="416.9" y="191.5" font-size="8.5" text-anchor="end" fill="#1E1E1E">−10</text>
+<text x="8" y="236" font-size="8" fill="#5F5B58">Time saved = 1 − (time with CourseLens / time to read every comment of the main report), per course; a bar is the median</text>
+<text x="8" y="246.5" font-size="8" fill="#5F5B58">over the courses of its group. Below 0, CourseLens took longer: a handful of comments is read faster than a summary is</text>
+<text x="8" y="257" font-size="8" fill="#5F5B58">written and read. Courses with written comments in the main Q Report (72 in all), by school. Not shown: Kennedy School and</text>
+<text x="8" y="267.5" font-size="8" fill="#5F5B58">Medical School, whose reports hold rating tables and no written comments. Manual reading: median time to read the</text>
+<text x="8" y="278" font-size="8" fill="#5F5B58">comments of a group at 238 words/min. Bold: best value. Reasoning effort: low; † default.</text>
+</svg>

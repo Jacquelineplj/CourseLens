@@ -1,0 +1,402 @@
+{
+  "set": "school-sample-2-topup",
+  "heldOut": true,
+  "stratifiedBy": "school",
+  "note": "Continuation of school-sample-2 (seed 2, the same random order, from position 31) for FAS, HGSE and HSPH, drawn 2026-12-03 at the user's request so that the time benchmark has 30 courses with written comments per school: courses are taken in order until a school has 30. Timing only (summaries are not judged), summary prompt version 4, no syllabus part.",
+  "drawn": {
+    "term": "2027 Spring",
+    "seed": 2,
+    "perSchool": 60,
+    "syllabusPerSchool": 0,
+    "excludedEarlierCourses": 180,
+    "population": {
+      "FAS": {
+        "courses": 1102,
+        "courseTypes": [
+          "Lecture",
+          "Seminar",
+          "Studio",
+          "Workshop",
+          "Conference Course",
+          "Colloquium",
+          "Project",
+          "Discussion",
+          "Films",
+          "Performance"
+        ]
+      },
+      "HGSE": {
+        "courses": 123,
+        "courseTypes": [
+          "Regular Course",
+          "Lecture",
+          "Colloquium",
+          "Residency"
+        ]
+      },
+      "HKS": {
+        "courses": 106,
+        "courseTypes": [
+          "Lecture"
+        ]
+      },
+      "HMS": {
+        "courses": 125,
+        "courseTypes": [
+          "Discipline Specific",
+          "Lecture",
+          "Required",
+          "Elective",
+          "Seminar",
+          "Lecture/Workshop",
+          "AISC",
+          "BMI",
+          "Workshop"
+        ]
+      },
+      "HSPH": {
+        "courses": 185,
+        "courseTypes": [
+          "Lecture",
+          "Seminar",
+          "Online",
+          "Case Study",
+          "Discussion"
+        ]
+      }
+    },
+    "continuesFrom": "eval/courses.school-sample-2.json",
+    "order": "eval/courses.school-sample-2-extended.json",
+    "positions": {
+      "FAS": [
+        31,
+        52
+      ],
+      "HGSE": [
+        31,
+        40
+      ],
+      "HSPH": [
+        31,
+        33
+      ]
+    }
+  },
+  "courses": [
+    {
+      "courseId": "208168",
+      "query": "208168",
+      "code": "BPH 329",
+      "title": "Scientific Teaching Fellow Related Work",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Bio Sciences in Public Health"
+    },
+    {
+      "courseId": "118970",
+      "query": "118970",
+      "code": "RELIGION 1315",
+      "title": "Early Christian Apocrypha",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Religion, The Study of"
+    },
+    {
+      "courseId": "205188",
+      "query": "205188",
+      "code": "AMSTDIES 314B",
+      "title": "Colloquium on Pedagogy and Professional Development",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "American Studies"
+    },
+    {
+      "courseId": "122149",
+      "query": "122149",
+      "code": "ANTHRO 1836BR",
+      "title": "Sensory Ethnography 2",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Anthropology"
+    },
+    {
+      "courseId": "203921",
+      "query": "203921",
+      "code": "SOCIOL 3316",
+      "title": "Politics and Social Change",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Sociology"
+    },
+    {
+      "courseId": "233893",
+      "query": "233893",
+      "code": "RELIGION 128",
+      "title": "Buddhism and the Environment",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Religion, The Study of"
+    },
+    {
+      "courseId": "233887",
+      "query": "233887",
+      "code": "ENGLISH 182FF",
+      "title": "Indigenous Sci Fi, Horror, Fantasy, and Futurisms",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "English"
+    },
+    {
+      "courseId": "140638",
+      "query": "140638",
+      "code": "LING 177",
+      "title": "The Alabama Language: towards documentation and revitalization",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Linguistics"
+    },
+    {
+      "courseId": "224872",
+      "query": "224872",
+      "code": "HIST-LIT 93AH",
+      "title": "Music, Politics, and Protest in the United States",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "History & Literature"
+    },
+    {
+      "courseId": "233853",
+      "query": "233853",
+      "code": "JEWISHST 236R",
+      "title": "Jews and Christians in the Ottoman Empire",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Near Eastern Languages & Civ"
+    },
+    {
+      "courseId": "143462",
+      "query": "143462",
+      "code": "ECON 2535",
+      "title": "Advanced Topics in International Trade",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Economics"
+    },
+    {
+      "courseId": "161263",
+      "query": "161263",
+      "code": "ESE 166",
+      "title": "State-of-the-Art Harvard Climate Observatory and Associated Instrumentation",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Environmental Sci & Engineer"
+    },
+    {
+      "courseId": "212841",
+      "query": "212841",
+      "code": "GENED 1131",
+      "title": "Loss",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "General Education"
+    },
+    {
+      "courseId": "233934",
+      "query": "233934",
+      "code": "GENED 1193",
+      "title": "Sex, Gender, and Sexuality",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "General Education"
+    },
+    {
+      "courseId": "113721",
+      "query": "113721",
+      "code": "STAT 171",
+      "title": "Introduction to Stochastic Processes",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Statistics"
+    },
+    {
+      "courseId": "135148",
+      "query": "135148",
+      "code": "PHIL 144",
+      "title": "Mathematical Logic II: Mathematics -- Incompleteness",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Philosophy"
+    },
+    {
+      "courseId": "110300",
+      "query": "110300",
+      "code": "ECON 2148",
+      "title": "Causal Inference in Economics",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Economics"
+    },
+    {
+      "courseId": "113615",
+      "query": "113615",
+      "code": "ECON 2020B",
+      "title": "Microeconomic Theory II",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Economics"
+    },
+    {
+      "courseId": "233712",
+      "query": "233712",
+      "code": "EDU A043",
+      "title": "Leading from the Middle: Influence, Collaboration, and Change without Positional Power",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "226632",
+      "query": "226632",
+      "code": "EDU T002A",
+      "title": "Critical Race Theory in Education",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "180858",
+      "query": "180858",
+      "code": "EDU S030",
+      "title": "Intermediate Statistics for Educational Research: Applied Linear Regression",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "227657",
+      "query": "227657",
+      "code": "EDU BA043",
+      "title": "An Introduction to Education Finance and Budgeting",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "180043",
+      "query": "180043",
+      "code": "EDU A027",
+      "title": "Strategic Finance for Nonprofit Leaders",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "233769",
+      "query": "233769",
+      "code": "EDU T450BY",
+      "title": "Leading Workforce Learning in the Age of AI",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "233534",
+      "query": "233534",
+      "code": "EDU S532",
+      "title": "Building Evidence for Policy Through Research Partnerships in Education",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "225901",
+      "query": "225901",
+      "code": "ID 232",
+      "title": "Communication Strategies and Tactics for Public Health Advocates",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "HSPH Interdepartmental"
+    },
+    {
+      "courseId": "233953",
+      "query": "233953",
+      "code": "ID 574",
+      "title": "Core Principles of Data Science II",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "HSPH Interdepartmental"
+    },
+    {
+      "courseId": "203471",
+      "query": "203471",
+      "code": "BST 254",
+      "title": "Special Topics in Biostatistics (2.5 cr)",
+      "term": "2027 Spring",
+      "school": "HSPH",
+      "department": "Biostatistics"
+    },
+    {
+      "courseId": "205193",
+      "query": "205193",
+      "code": "E-PSCI 120",
+      "title": "Introduction to Planetary Sciences",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Earth & Planetary Sciences"
+    },
+    {
+      "courseId": "127960",
+      "query": "127960",
+      "code": "AFRAMER 191X",
+      "title": "African American Lives in the Law",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "African & African Amer Studies"
+    },
+    {
+      "courseId": "159872",
+      "query": "159872",
+      "code": "YORUBA AB",
+      "title": "Elementary Yoruba",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "African & African Amer Studies"
+    },
+    {
+      "courseId": "211359",
+      "query": "211359",
+      "code": "BE 129",
+      "title": "Introduction to Bioelectronics",
+      "term": "2027 Spring",
+      "school": "FAS",
+      "department": "Biomedical Engineering"
+    },
+    {
+      "courseId": "180090",
+      "query": "180090",
+      "code": "EDU A122A",
+      "title": "Family and Community Engagement in Education: Partnerships for Whole-School Improvement",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "216693",
+      "query": "216693",
+      "code": "EDU H210V",
+      "title": "Empowering Human Relationships Across Developmental Contexts",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    },
+    {
+      "courseId": "220688",
+      "query": "220688",
+      "code": "EDU T549",
+      "title": "Technology-enhanced Language Learning and Teaching",
+      "term": "2027 Spring",
+      "school": "HGSE",
+      "department": "Education"
+    }
+  ]
+}

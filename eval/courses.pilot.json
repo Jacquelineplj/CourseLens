@@ -1,0 +1,10 @@
+{
+  "set": "pilot-dev",
+  "heldOut": false,
+  "note": "Courses used while developing the prompt. For checking that the harness works, not for reporting results.",
+  "courses": [
+    { "courseId": "110766", "query": "STAT 110" },
+    { "courseId": "156936", "query": "COMPSCI 2822R" },
+    { "courseId": "226387", "query": "ECON 1445" }
+  ]
+}

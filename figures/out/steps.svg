@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504pt" height="270pt" viewBox="0 0 504 270" font-family="'IBM Plex Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif" role="img">
+<title>Steps from the search results to a course’s Q Report, by hand and with CourseLens</title>
+<desc>Median number of clicks, searches and page loads per course over 110 courses: by hand 6 to the main report and 10 to every report CourseLens read, with CourseLens 1.</desc>
+<defs>
+<pattern id="hatch-a" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(45)"><rect width="4" height="4" fill="#D6D3D0"/><line x1="0" y1="0" x2="0" y2="4" stroke="#5F5B58" stroke-width="1.3"/></pattern>
+<pattern id="hatch-b" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(135)"><rect width="3" height="3" fill="#fff"/><line x1="0" y1="0" x2="0" y2="3" stroke="#1E1E1E" stroke-width="1.5"/></pattern>
+</defs>
+<rect width="504" height="270" fill="#fff"/>
+<text x="8" y="15" font-size="10.5" font-weight="700" fill="#1E1E1E">Steps from the search results to a course’s Q Report</text>
+<text x="8" y="28" font-size="9" fill="#5F5B58">The shortest route by hand on Harvard’s sites, against one click with CourseLens</text>
+<g transform="translate(8 38)"><rect width="14" height="8" rx="1.5" fill="#A51C30"/></g>
+<text x="27" y="45" font-size="8" fill="#1E1E1E">Click</text>
+<g transform="translate(61.56 38)"><rect x="0.4" y="0.4" width="13.2" height="7.2" rx="1.5" fill="url(#hatch-b)" stroke="#1E1E1E" stroke-width="0.8"/></g>
+<text x="80.56" y="45" font-size="8" fill="#1E1E1E">Search</text>
+<g transform="translate(124.08 38)"><rect width="14" height="8" rx="1.5" fill="url(#hatch-a)"/></g>
+<text x="143.08" y="45" font-size="8" fill="#1E1E1E">Page load</text>
+<line x1="196" y1="62" x2="196" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="196" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">0</text>
+<line x1="250" y1="62" x2="250" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="250" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">2</text>
+<line x1="304" y1="62" x2="304" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="304" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">4</text>
+<line x1="358" y1="62" x2="358" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="358" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">6</text>
+<line x1="412" y1="62" x2="412" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="412" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">8</text>
+<line x1="466" y1="62" x2="466" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="466" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">10</text>
+<line x1="196" y1="197" x2="466" y2="197" stroke="#8C8885" stroke-width="0.7"/>
+<line x1="196" y1="62" x2="196" y2="197" stroke="#8C8885" stroke-width="0.7"/>
+<text x="331" y="220" font-size="8.5" text-anchor="middle" fill="#1E1E1E">Steps per course (count; median over courses)</text>
+<text x="8" y="75" font-size="9" fill="#1E1E1E">Manual: the main report</text>
+<text x="8" y="85" font-size="8" fill="#5F5B58">all 110 courses</text>
+<rect x="196" y="69.5" width="80" height="12" fill="#A51C30"><title>Manual: the main report: 3 clicks</title></rect>
+<text x="236" y="78.4" font-size="8" text-anchor="middle" fill="#fff">3 clicks</text>
+<path d="M278 69.5h78a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-78z" fill="url(#hatch-a)"><title>Manual: the main report: 3 page loads</title></path>
+<rect x="291.14" y="70.9" width="53.72" height="9.2" rx="2" fill="#fff"/>
+<text x="318" y="78.4" font-size="8" text-anchor="middle" fill="#1E1E1E">3 page loads</text>
+<text x="363" y="78.7" font-size="10" font-weight="700" fill="#1E1E1E">6</text>
+<text x="20" y="102" font-size="9" fill="#1E1E1E">link on the course page</text>
+<text x="20" y="112" font-size="8" fill="#5F5B58">FAS, HGSE, HKS, HMS · n = 82</text>
+<rect x="196" y="96.5" width="80" height="12" fill="#A51C30"><title>link on the course page: 3 clicks</title></rect>
+<text x="236" y="105.4" font-size="8" text-anchor="middle" fill="#fff">3 clicks</text>
+<path d="M278 96.5h78a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-78z" fill="url(#hatch-a)"><title>link on the course page: 3 page loads</title></path>
+<rect x="291.14" y="97.9" width="53.72" height="9.2" rx="2" fill="#fff"/>
+<text x="318" y="105.4" font-size="8" text-anchor="middle" fill="#1E1E1E">3 page loads</text>
+<text x="363" y="105.7" font-size="10" font-weight="700" fill="#1E1E1E">6</text>
+<text x="20" y="129" font-size="9" fill="#1E1E1E">search on QReports</text>
+<text x="20" y="139" font-size="8" fill="#5F5B58">HSPH · n = 28</text>
+<rect x="196" y="123.5" width="80" height="12" fill="#A51C30"><title>search on QReports: 3 clicks</title></rect>
+<text x="236" y="132.4" font-size="8" text-anchor="middle" fill="#fff">3 clicks</text>
+<rect x="278" y="123.5" width="25" height="12" fill="url(#hatch-b)"><title>search on QReports: 1 search</title></rect>
+<rect x="278.4" y="123.9" width="24.2" height="11.2" fill="none" stroke="#1E1E1E" stroke-width="0.8"/>
+<path d="M305 123.5h105a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-105z" fill="url(#hatch-a)"><title>search on QReports: 4 page loads</title></path>
+<rect x="331.64" y="124.9" width="53.72" height="9.2" rx="2" fill="#fff"/>
+<text x="358.5" y="132.4" font-size="8" text-anchor="middle" fill="#1E1E1E">4 page loads</text>
+<text x="417" y="132.7" font-size="10" font-weight="700" fill="#1E1E1E">8</text>
+<text x="8" y="156" font-size="9" fill="#1E1E1E">Manual: every report CourseLens read</text>
+<text x="8" y="166" font-size="8" fill="#5F5B58">median 3 reports · all 110 courses</text>
+<rect x="196" y="150.5" width="134" height="12" fill="#A51C30"><title>Manual: every report CourseLens read: 5 clicks</title></rect>
+<text x="263" y="159.4" font-size="8" text-anchor="middle" fill="#fff">5 clicks</text>
+<path d="M332 150.5h132a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-132z" fill="url(#hatch-a)"><title>Manual: every report CourseLens read: 5 page loads</title></path>
+<rect x="372.14" y="151.9" width="53.72" height="9.2" rx="2" fill="#fff"/>
+<text x="399" y="159.4" font-size="8" text-anchor="middle" fill="#1E1E1E">5 page loads</text>
+<text x="471" y="159.7" font-size="10" font-weight="700" fill="#1E1E1E">10</text>
+<text x="8" y="183" font-size="9" font-weight="700" fill="#1E1E1E">CourseLens</text>
+<text x="8" y="193" font-size="8" fill="#5F5B58">all 110 courses</text>
+<path d="M196 177.5h25a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-25z" fill="#A51C30"><title>CourseLens: 1 click</title></path>
+<text x="228" y="186.7" font-size="10" font-weight="700" fill="#1E1E1E">1</text>
+<text x="8" y="241" font-size="8" fill="#5F5B58">A step is a click, a search or a page load, counted along the shortest route from the my.harvard results page (walked on the</text>
+<text x="8" y="251.5" font-size="8" fill="#5F5B58">live sites on 3 Dec 2026); not observed behaviour. Median over the 110 of 150 sampled courses that have a Q Report: by hand</text>
+<text x="8" y="262" font-size="8" fill="#5F5B58">3 clicks + 3 page loads = 6 steps; with CourseLens 1 click.</text>
+</svg>

@@ -1,0 +1,200 @@
+{
+  "resolvedAt": "2026-12-05T23:47:05.118Z",
+  "baseUrl": "https://api.cs2680.com",
+  "asked": [
+    "GPT-5.6 Luna",
+    "GPT-5.6 Terra",
+    "GPT-6.2 Sol",
+    "Claude Sonnet 5",
+    "Claude Opus 5",
+    "Claude Haiku 4.5",
+    "Gemini 3.8 Flash"
+  ],
+  "unresolved": [],
+  "models": [
+    {
+      "name": "GPT-5.6 Luna",
+      "slug": "gpt-5.6-luna",
+      "id": "gpt-5.6-luna",
+      "listedName": "GPT-5.6 Luna",
+      "ownedBy": "huit-openai",
+      "format": "chat",
+      "params": {
+        "reasoning_effort": "low",
+        "max_tokens": 16384
+      },
+      "supportedParameters": [
+        "max_tokens",
+        "reasoning_effort",
+        "stream"
+      ],
+      "contextLength": 922000,
+      "price": {
+        "input": 0.2,
+        "output": 1.2,
+        "cachedInput": 0.02,
+        "cacheWrite": 0.25,
+        "per": "1M tokens"
+      }
+    },
+    {
+      "name": "GPT-5.6 Terra",
+      "slug": "gpt-5.6-terra",
+      "id": "gpt-5.6-terra",
+      "listedName": "GPT-5.6 Terra",
+      "ownedBy": "huit-openai",
+      "format": "chat",
+      "params": {
+        "reasoning_effort": "low",
+        "max_tokens": 16384
+      },
+      "supportedParameters": [
+        "max_tokens",
+        "reasoning_effort",
+        "stop",
+        "stream"
+      ],
+      "contextLength": 922000,
+      "price": {
+        "input": 2,
+        "output": 12,
+        "cachedInput": 0.2,
+        "cacheWrite": null,
+        "per": "1M tokens"
+      }
+    },
+    {
+      "name": "GPT-6.2 Sol",
+      "slug": "gpt-6.2-sol",
+      "id": "gpt-6.2-sol",
+      "listedName": "GPT-6.2 Sol",
+      "ownedBy": "huit-openai",
+      "format": "chat",
+      "params": {
+        "reasoning_effort": "low",
+        "max_tokens": 16384
+      },
+      "supportedParameters": [
+        "max_tokens",
+        "reasoning_effort",
+        "stream"
+      ],
+      "contextLength": 922000,
+      "price": {
+        "input": 2.5,
+        "output": 10,
+        "cachedInput": 0.25,
+        "cacheWrite": null,
+        "per": "1M tokens"
+      }
+    },
+    {
+      "name": "Claude Sonnet 5",
+      "slug": "claude-sonnet-5",
+      "id": "claude-sonnet-5",
+      "listedName": "Claude Sonnet 5",
+      "ownedBy": "huit-bedrock",
+      "format": "chat",
+      "params": {
+        "reasoning_effort": "low",
+        "max_tokens": 16384
+      },
+      "supportedParameters": [
+        "max_tokens",
+        "reasoning_effort",
+        "stop",
+        "stream"
+      ],
+      "contextLength": 1000000,
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cachedInput": 0.2,
+        "cacheWrite": 2.5,
+        "per": "1M tokens"
+      }
+    },
+    {
+      "name": "Claude Opus 5",
+      "slug": "claude-opus-5",
+      "id": "claude-opus-5",
+      "listedName": "Claude Opus 5",
+      "ownedBy": "huit-bedrock",
+      "format": "chat",
+      "params": {
+        "reasoning_effort": "low",
+        "max_tokens": 16384
+      },
+      "supportedParameters": [
+        "max_tokens",
+        "reasoning_effort",
+        "stop",
+        "stream"
+      ],
+      "contextLength": 1000000,
+      "price": {
+        "input": 5,
+        "output": 25,
+        "cachedInput": 0.5,
+        "cacheWrite": 6.25,
+        "per": "1M tokens"
+      }
+    },
+    {
+      "name": "Claude Haiku 4.5",
+      "slug": "claude-haiku-4.5",
+      "id": "claude-haiku-4.5",
+      "listedName": "Claude Haiku 4.5",
+      "ownedBy": "huit-bedrock",
+      "format": "chat",
+      "params": {
+        "max_tokens": 16384
+      },
+      "effortNote": "left out: on this gateway \"low\" switches extended reasoning on for this model, and the default is its least-reasoning mode",
+      "supportedParameters": [
+        "max_tokens",
+        "reasoning_effort",
+        "stop",
+        "stream",
+        "temperature",
+        "top_p"
+      ],
+      "contextLength": 200000,
+      "price": {
+        "input": 1,
+        "output": 5,
+        "cachedInput": 0.1,
+        "cacheWrite": 1.25,
+        "per": "1M tokens"
+      }
+    },
+    {
+      "name": "Gemini 3.8 Flash",
+      "slug": "gemini-3.8-flash",
+      "id": "gemini-3.8-flash",
+      "listedName": "Gemini 3.8 Flash",
+      "ownedBy": "huit-gemini",
+      "format": "chat",
+      "params": {
+        "reasoning_effort": "low",
+        "max_tokens": 16384
+      },
+      "supportedParameters": [
+        "max_tokens",
+        "reasoning_effort",
+        "stop",
+        "stream",
+        "temperature",
+        "top_p"
+      ],
+      "contextLength": 1048576,
+      "price": {
+        "input": 0.75,
+        "output": 3.75,
+        "cachedInput": 0.075,
+        "cacheWrite": null,
+        "per": "1M tokens"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "courseId": "000000",
+  "annotator": "",
+  "primaryOffering": { "term": "", "instructor": "" },
+  "slots": {
+    "hours_per_week": null,
+    "assignments_count": null,
+    "assignments_cadence": null,
+    "midterms": null,
+    "final_exam": null,
+    "final_project_or_paper": null,
+    "weights_stated": "no",
+    "grading_tone": null
+  },
+  "grading": null
+}

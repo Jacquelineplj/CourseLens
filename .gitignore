@@ -1,0 +1,16 @@
+node_modules/
+# Dev browser profile: contains your Harvard login session. Never commit.
+dev/.chromium-profile/
+.DS_Store
+# Raw evaluation runs: prompts, Q Report comments and summaries. Restricted data; never commit.
+eval/runs/
+# Model API key and dashboard cookie for eval/api-bench.mjs. Never commit.
+.env.local
+# Raw records of the API model comparison: summaries and judge notes that quote Q Report comments. Restricted data; never commit.
+eval/api-runs/
+# Intermediate output of the poster generator; the finished poster is in poster/.
+poster/src/out/
+# Kept on this machine only: the poster as it was before the model comparison (superseded, and
+# its numbers are not the reported ones), and the course's poster template (not ours to publish).
+poster/archive/
+docs/SEAS Poster*.pptx

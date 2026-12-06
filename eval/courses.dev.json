@@ -1,0 +1,15 @@
+{
+  "set": "dev",
+  "heldOut": false,
+  "note": "Development courses from four schools, for trying a prompt change before it is measured on a held-out sample.",
+  "courses": [
+    { "courseId": "110766", "query": "STAT 110" },
+    { "courseId": "156936", "query": "COMPSCI 2822R" },
+    { "courseId": "226387", "query": "ECON 1445" },
+    { "courseId": "113326", "query": "ECON 10A" },
+    { "courseId": "152514", "query": "COMPSCI 50" },
+    { "courseId": "218863", "query": "EPA 101" },
+    { "courseId": "190528", "query": "HPM 210" },
+    { "courseId": "171119", "query": "SUP 500" }
+  ]
+}

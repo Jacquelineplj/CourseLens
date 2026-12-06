@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504pt" height="276pt" viewBox="0 0 504 276" font-family="'IBM Plex Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif" role="img">
+<title>Time saved with CourseLens, by the number of comments in the Q Report</title>
+<desc>Median share of time saved against reading every comment, for CourseLens with each of 7 language models, in three groups of courses by the number of written comments in the main Q Report: 1–5 comments (25 courses), 6–30 comments (22 courses), 31+ comments (25 courses).</desc>
+<defs>
+<pattern id="hatch-a" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(45)"><rect width="4" height="4" fill="#D6D3D0"/><line x1="0" y1="0" x2="0" y2="4" stroke="#5F5B58" stroke-width="1.3"/></pattern>
+<pattern id="hatch-b" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(135)"><rect width="3" height="3" fill="#fff"/><line x1="0" y1="0" x2="0" y2="3" stroke="#1E1E1E" stroke-width="1.5"/></pattern>
+</defs>
+<rect width="504" height="276" fill="#fff"/>
+<text x="8" y="15" font-size="10.5" font-weight="700" fill="#1E1E1E">Time saved with CourseLens, by the number of comments in the Q Report</text>
+<text x="8" y="28" font-size="9" fill="#5F5B58">The longer the report, the more time the summary saves</text>
+<g transform="translate(8 38)"><rect width="14" height="8" rx="1.5" fill="#A51C30"/></g>
+<text x="27" y="45" font-size="8" fill="#1E1E1E">CourseLens: median time saved in the group (left of 0: slower than reading the comments)</text>
+<text x="8" y="89.6" font-size="9" fill="#1E1E1E">GPT-6.2 Sol</text>
+<text x="8" y="106.6" font-size="9" fill="#1E1E1E">GPT-5.6 Terra</text>
+<text x="8" y="123.6" font-size="9" fill="#1E1E1E">GPT-5.6 Luna</text>
+<text x="8" y="140.6" font-size="9" fill="#1E1E1E">Claude Opus 5</text>
+<text x="8" y="157.6" font-size="9" fill="#1E1E1E">Gemini 3.8 Flash</text>
+<text x="8" y="174.6" font-size="9" fill="#1E1E1E">Claude Sonnet 5</text>
+<text x="8" y="191.6" font-size="9" fill="#1E1E1E">Claude Haiku 4.5 †</text>
+<text x="112" y="59" font-size="9" font-weight="700" fill="#1E1E1E">a</text>
+<text x="122" y="59" font-size="9" font-weight="700" fill="#1E1E1E">1–5 comments · n = 25</text>
+<text x="122" y="70.5" font-size="8" fill="#5F5B58">manual reading: 31 s</text>
+<line x1="112" y1="78" x2="112" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="112" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">−100</text>
+<line x1="137" y1="78" x2="137" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="137" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">−50</text>
+<line x1="162" y1="78" x2="162" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="162" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">0</text>
+<line x1="187" y1="78" x2="187" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="187" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">50</text>
+<line x1="212" y1="78" x2="212" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="212" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">100</text>
+<line x1="112" y1="197" x2="212" y2="197" stroke="#8C8885" stroke-width="0.7"/>
+<text x="162" y="220" font-size="8.5" text-anchor="middle" fill="#1E1E1E">Time saved (%)</text>
+<line x1="162" y1="78" x2="162" y2="197" stroke="#8C8885" stroke-width="0.9"/>
+<path d="M162 82h-4.2a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h4.2z" fill="#A51C30"><title>GPT-6.2 Sol, 1–5 comments: −12% of the time saved</title></path>
+<text x="151.8" y="89.5" font-size="8.5" text-anchor="end" font-weight="700" fill="#1E1E1E">−12</text>
+<path d="M162 99h-20.2a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h20.2z" fill="#A51C30"><title>GPT-5.6 Terra, 1–5 comments: −44% of the time saved</title></path>
+<text x="135.8" y="106.5" font-size="8.5" text-anchor="end" fill="#1E1E1E">−44</text>
+<path d="M162 116h-20.8a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h20.8z" fill="#A51C30"><title>GPT-5.6 Luna, 1–5 comments: −46% of the time saved</title></path>
+<text x="135.2" y="123.5" font-size="8.5" text-anchor="end" fill="#1E1E1E">−46</text>
+<path d="M162 133h-36.4a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h36.4z" fill="#A51C30"><title>Claude Opus 5, 1–5 comments: −77% of the time saved</title></path>
+<text x="119.6" y="140.5" font-size="8.5" text-anchor="end" fill="#1E1E1E">−77</text>
+<path d="M162 150h-16.6a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h16.6z" fill="#A51C30"><title>Gemini 3.8 Flash, 1–5 comments: −37% of the time saved</title></path>
+<text x="139.4" y="157.5" font-size="8.5" text-anchor="end" fill="#1E1E1E">−37</text>
+<path d="M162 167h-37.45a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h37.45z" fill="#A51C30"><title>Claude Sonnet 5, 1–5 comments: −79% of the time saved</title></path>
+<text x="118.55" y="174.5" font-size="8.5" text-anchor="end" fill="#1E1E1E">−79</text>
+<path d="M162 184h-21.5a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h21.5z" fill="#A51C30"><title>Claude Haiku 4.5 †, 1–5 comments: −47% of the time saved</title></path>
+<text x="134.5" y="191.5" font-size="8.5" text-anchor="end" fill="#1E1E1E">−47</text>
+<text x="244" y="59" font-size="9" font-weight="700" fill="#1E1E1E">b</text>
+<text x="254" y="59" font-size="9" font-weight="700" fill="#1E1E1E">6–30 comments · n = 22</text>
+<text x="254" y="70.5" font-size="8" fill="#5F5B58">manual reading: 2.2 min</text>
+<line x1="244" y1="78" x2="244" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="244" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">−100</text>
+<line x1="269" y1="78" x2="269" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="269" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">−50</text>
+<line x1="294" y1="78" x2="294" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="294" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">0</text>
+<line x1="319" y1="78" x2="319" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="319" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">50</text>
+<line x1="344" y1="78" x2="344" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="344" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">100</text>
+<line x1="244" y1="197" x2="344" y2="197" stroke="#8C8885" stroke-width="0.7"/>
+<text x="294" y="220" font-size="8.5" text-anchor="middle" fill="#1E1E1E">Time saved (%)</text>
+<line x1="294" y1="78" x2="294" y2="197" stroke="#8C8885" stroke-width="0.9"/>
+<path d="M294 82h31.8a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-31.8z" fill="#A51C30"><title>GPT-6.2 Sol, 6–30 comments: 68% of the time saved</title></path>
+<text x="331.8" y="89.5" font-size="8.5" font-weight="700" fill="#1E1E1E">68</text>
+<path d="M294 99h25.85a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-25.85z" fill="#A51C30"><title>GPT-5.6 Terra, 6–30 comments: 56% of the time saved</title></path>
+<text x="325.85" y="106.5" font-size="8.5" fill="#1E1E1E">56</text>
+<path d="M294 116h26.15a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-26.15z" fill="#A51C30"><title>GPT-5.6 Luna, 6–30 comments: 56% of the time saved</title></path>
+<text x="326.15" y="123.5" font-size="8.5" fill="#1E1E1E">56</text>
+<path d="M294 133h23.05a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-23.05z" fill="#A51C30"><title>Claude Opus 5, 6–30 comments: 50% of the time saved</title></path>
+<text x="323.05" y="140.5" font-size="8.5" fill="#1E1E1E">50</text>
+<path d="M294 150h26.3a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-26.3z" fill="#A51C30"><title>Gemini 3.8 Flash, 6–30 comments: 57% of the time saved</title></path>
+<text x="326.3" y="157.5" font-size="8.5" fill="#1E1E1E">57</text>
+<path d="M294 167h26.85a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-26.85z" fill="#A51C30"><title>Claude Sonnet 5, 6–30 comments: 58% of the time saved</title></path>
+<text x="326.85" y="174.5" font-size="8.5" fill="#1E1E1E">58</text>
+<path d="M294 184h23.1a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-23.1z" fill="#A51C30"><title>Claude Haiku 4.5 †, 6–30 comments: 50% of the time saved</title></path>
+<text x="323.1" y="191.5" font-size="8.5" fill="#1E1E1E">50</text>
+<text x="376" y="59" font-size="9" font-weight="700" fill="#1E1E1E">c</text>
+<text x="386" y="59" font-size="9" font-weight="700" fill="#1E1E1E">31+ comments · n = 25</text>
+<text x="386" y="70.5" font-size="8" fill="#5F5B58">manual reading: 10 min</text>
+<line x1="376" y1="78" x2="376" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="376" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">−100</text>
+<line x1="401" y1="78" x2="401" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="401" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">−50</text>
+<line x1="426" y1="78" x2="426" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="426" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">0</text>
+<line x1="451" y1="78" x2="451" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="451" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">50</text>
+<line x1="476" y1="78" x2="476" y2="197" stroke="#DEDBD8" stroke-width="0.5"/>
+<text x="476" y="207.5" font-size="8" text-anchor="middle" fill="#5F5B58">100</text>
+<line x1="376" y1="197" x2="476" y2="197" stroke="#8C8885" stroke-width="0.7"/>
+<text x="426" y="220" font-size="8.5" text-anchor="middle" fill="#1E1E1E">Time saved (%)</text>
+<line x1="426" y1="78" x2="426" y2="197" stroke="#8C8885" stroke-width="0.9"/>
+<path d="M426 82h43.8a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-43.8z" fill="#A51C30"><title>GPT-6.2 Sol, 31+ comments: 92% of the time saved</title></path>
+<text x="475.8" y="89.5" font-size="8.5" font-weight="700" fill="#1E1E1E">92</text>
+<path d="M426 99h42.4a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-42.4z" fill="#A51C30"><title>GPT-5.6 Terra, 31+ comments: 89% of the time saved</title></path>
+<text x="474.4" y="106.5" font-size="8.5" fill="#1E1E1E">89</text>
+<path d="M426 116h43a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-43z" fill="#A51C30"><title>GPT-5.6 Luna, 31+ comments: 90% of the time saved</title></path>
+<text x="475" y="123.5" font-size="8.5" fill="#1E1E1E">90</text>
+<path d="M426 133h42.1a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-42.1z" fill="#A51C30"><title>Claude Opus 5, 31+ comments: 88% of the time saved</title></path>
+<text x="474.1" y="140.5" font-size="8.5" fill="#1E1E1E">88</text>
+<path d="M426 150h43.15a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-43.15z" fill="#A51C30"><title>Gemini 3.8 Flash, 31+ comments: 90% of the time saved</title></path>
+<text x="475.15" y="157.5" font-size="8.5" fill="#1E1E1E">90</text>
+<path d="M426 167h42.45a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-42.45z" fill="#A51C30"><title>Claude Sonnet 5, 31+ comments: 89% of the time saved</title></path>
+<text x="474.45" y="174.5" font-size="8.5" fill="#1E1E1E">89</text>
+<path d="M426 184h41.9a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-41.9z" fill="#A51C30"><title>Claude Haiku 4.5 †, 31+ comments: 88% of the time saved</title></path>
+<text x="473.9" y="191.5" font-size="8.5" fill="#1E1E1E">88</text>
+<text x="8" y="236" font-size="8" fill="#5F5B58">Time saved = 1 − (time with CourseLens / time to read every comment of the main report), per course; a bar is the median</text>
+<text x="8" y="246.5" font-size="8" fill="#5F5B58">over the courses of its group. Below 0, CourseLens took longer: a handful of comments is read faster than a summary is</text>
+<text x="8" y="257" font-size="8" fill="#5F5B58">written and read. Groups by the number of written comments in the course’s main Q Report (72 courses in all). Manual</text>
+<text x="8" y="267.5" font-size="8" fill="#5F5B58">reading: median time to read the comments of a group at 238 words/min. Bold: best value. Reasoning effort: low; † default.</text>
+</svg>

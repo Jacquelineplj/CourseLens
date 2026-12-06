@@ -1,0 +1,1133 @@
+{
+  "run": "school-sample-2-v4-api-2026-12-05",
+  "source": "school-sample-2-v4",
+  "wpm": 238,
+  "models": {
+    "GPT-5.6 Luna": {
+      "slug": "gpt-5.6-luna",
+      "summaries": 110,
+      "withComments": {
+        "n": 72,
+        "readS": 132.4,
+        "courseLensS": 55.7,
+        "toFirstWordsS": 4,
+        "toSummaryS": 6.4,
+        "savedMedian": 0.563,
+        "faster": 49
+      },
+      "savedMedianCI": [
+        0.255,
+        0.792
+      ],
+      "bySchool": {
+        "Education": {
+          "n": 25,
+          "readS": 545.8,
+          "courseLensS": 55.6,
+          "toFirstWordsS": 3.2,
+          "toSummaryS": 5.7,
+          "savedMedian": 0.878,
+          "faster": 25,
+          "summarized": 25
+        },
+        "Arts & Sciences": {
+          "n": 19,
+          "readS": 121.5,
+          "courseLensS": 55.7,
+          "toFirstWordsS": 3.9,
+          "toSummaryS": 6.4,
+          "savedMedian": 0.519,
+          "faster": 12,
+          "summarized": 20
+        },
+        "Public Health": {
+          "n": 28,
+          "readS": 36.8,
+          "courseLensS": 53.2,
+          "toFirstWordsS": 4.5,
+          "toSummaryS": 6.5,
+          "savedMedian": -0.07,
+          "faster": 12,
+          "summarized": 28
+        },
+        "Kennedy School": {
+          "n": 26,
+          "readS": null,
+          "courseLensS": 49.5,
+          "toFirstWordsS": 3.7,
+          "toSummaryS": 5.9,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 26
+        },
+        "Medical School": {
+          "n": 11,
+          "readS": null,
+          "courseLensS": 13.4,
+          "toFirstWordsS": 1.4,
+          "toSummaryS": 1.8,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 11
+        }
+      },
+      "byComments": {
+        "1-5": {
+          "n": 25,
+          "readS": 31,
+          "courseLensS": 49.7,
+          "toFirstWordsS": 3.9,
+          "toSummaryS": 5.7,
+          "savedMedian": -0.456,
+          "faster": 5
+        },
+        "6-30": {
+          "n": 22,
+          "readS": 132.4,
+          "courseLensS": 58,
+          "toFirstWordsS": 4.3,
+          "toSummaryS": 6.6,
+          "savedMedian": 0.563,
+          "faster": 19
+        },
+        "31+": {
+          "n": 25,
+          "readS": 597,
+          "courseLensS": 57.3,
+          "toFirstWordsS": 3.7,
+          "toSummaryS": 6,
+          "savedMedian": 0.9,
+          "faster": 25
+        }
+      },
+      "toFirstWordsS": 3.7,
+      "toSummaryS": 5.9,
+      "readSummaryS": 47.1,
+      "waitAndReadS": 52.1,
+      "verdicts": {
+        "supported": 1757,
+        "partial": 220,
+        "unsupported": 14,
+        "contradicted": 5
+      },
+      "table": {
+        "accuracy": 0.8802605210420842,
+        "accuracyCI": [
+          0.8662121051963442,
+          0.8939444295241932
+        ],
+        "accuracyLenient": 0.935370741482966,
+        "claims": 1996,
+        "supported": 1757,
+        "partial": 220,
+        "unsupported": 14,
+        "contradicted": 5,
+        "citationPrecision": 0.955858310626703,
+        "citationCoverage": 0.9795918367346939,
+        "ttftMs": 921.5,
+        "totalMs": 3286.5,
+        "totalMsCI": [
+          3085.4375,
+          3511
+        ],
+        "costUsd": 0.0012930363636363639,
+        "inputTokens": 4359.945454545455,
+        "outputTokens": 350.8727272727273,
+        "summaryWords": 187
+      }
+    },
+    "GPT-5.6 Terra": {
+      "slug": "gpt-5.6-terra",
+      "summaries": 110,
+      "withComments": {
+        "n": 72,
+        "readS": 132.4,
+        "courseLensS": 54.5,
+        "toFirstWordsS": 4.1,
+        "toSummaryS": 7.8,
+        "savedMedian": 0.557,
+        "faster": 53
+      },
+      "savedMedianCI": [
+        0.36,
+        0.789
+      ],
+      "bySchool": {
+        "Education": {
+          "n": 25,
+          "readS": 545.8,
+          "courseLensS": 59.4,
+          "toFirstWordsS": 3.9,
+          "toSummaryS": 8,
+          "savedMedian": 0.881,
+          "faster": 25,
+          "summarized": 25
+        },
+        "Arts & Sciences": {
+          "n": 19,
+          "readS": 121.5,
+          "courseLensS": 54.3,
+          "toFirstWordsS": 3.5,
+          "toSummaryS": 6.6,
+          "savedMedian": 0.543,
+          "faster": 14,
+          "summarized": 20
+        },
+        "Public Health": {
+          "n": 28,
+          "readS": 36.8,
+          "courseLensS": 51.4,
+          "toFirstWordsS": 5,
+          "toSummaryS": 8.1,
+          "savedMedian": -0.04,
+          "faster": 14,
+          "summarized": 28
+        },
+        "Kennedy School": {
+          "n": 26,
+          "readS": null,
+          "courseLensS": 47.4,
+          "toFirstWordsS": 5.4,
+          "toSummaryS": 8.4,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 26
+        },
+        "Medical School": {
+          "n": 11,
+          "readS": null,
+          "courseLensS": 8.2,
+          "toFirstWordsS": 1.6,
+          "toSummaryS": 2.2,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 11
+        }
+      },
+      "byComments": {
+        "1-5": {
+          "n": 25,
+          "readS": 31,
+          "courseLensS": 46.4,
+          "toFirstWordsS": 4.6,
+          "toSummaryS": 7,
+          "savedMedian": -0.444,
+          "faster": 8
+        },
+        "6-30": {
+          "n": 22,
+          "readS": 132.4,
+          "courseLensS": 56.5,
+          "toFirstWordsS": 3.7,
+          "toSummaryS": 7.4,
+          "savedMedian": 0.557,
+          "faster": 20
+        },
+        "31+": {
+          "n": 25,
+          "readS": 597,
+          "courseLensS": 60,
+          "toFirstWordsS": 4.2,
+          "toSummaryS": 8.3,
+          "savedMedian": 0.888,
+          "faster": 25
+        }
+      },
+      "toFirstWordsS": 4.2,
+      "toSummaryS": 7.5,
+      "readSummaryS": 44.5,
+      "waitAndReadS": 52.4,
+      "verdicts": {
+        "supported": 1780,
+        "partial": 173,
+        "unsupported": 16,
+        "contradicted": 5
+      },
+      "table": {
+        "accuracy": 0.9017223910840932,
+        "accuracyCI": [
+          0.8891297534694562,
+          0.9137187709577231
+        ],
+        "accuracyLenient": 0.9455420466058764,
+        "claims": 1974,
+        "supported": 1780,
+        "partial": 173,
+        "unsupported": 16,
+        "contradicted": 5,
+        "citationPrecision": 0.9538706256627784,
+        "citationCoverage": 0.9893899204244032,
+        "ttftMs": 1285,
+        "totalMs": 4996.5,
+        "totalMsCI": [
+          4582,
+          5300
+        ],
+        "costUsd": 0.013237127272727273,
+        "inputTokens": 4359.945454545455,
+        "outputTokens": 376.43636363636364,
+        "summaryWords": 176.5
+      }
+    },
+    "GPT-6.2 Sol": {
+      "slug": "gpt-6.2-sol",
+      "summaries": 110,
+      "withComments": {
+        "n": 72,
+        "readS": 132.4,
+        "courseLensS": 39,
+        "toFirstWordsS": 3.1,
+        "toSummaryS": 6,
+        "savedMedian": 0.676,
+        "faster": 56
+      },
+      "savedMedianCI": [
+        0.505,
+        0.824
+      ],
+      "bySchool": {
+        "Education": {
+          "n": 25,
+          "readS": 545.8,
+          "courseLensS": 45,
+          "toFirstWordsS": 2.8,
+          "toSummaryS": 5.6,
+          "savedMedian": 0.909,
+          "faster": 25,
+          "summarized": 25
+        },
+        "Arts & Sciences": {
+          "n": 19,
+          "readS": 121.5,
+          "courseLensS": 39.9,
+          "toFirstWordsS": 3.2,
+          "toSummaryS": 6.1,
+          "savedMedian": 0.666,
+          "faster": 16,
+          "summarized": 20
+        },
+        "Public Health": {
+          "n": 28,
+          "readS": 36.8,
+          "courseLensS": 35.2,
+          "toFirstWordsS": 3.7,
+          "toSummaryS": 6.1,
+          "savedMedian": 0.302,
+          "faster": 15,
+          "summarized": 28
+        },
+        "Kennedy School": {
+          "n": 26,
+          "readS": null,
+          "courseLensS": 28.4,
+          "toFirstWordsS": 3.6,
+          "toSummaryS": 5.3,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 26
+        },
+        "Medical School": {
+          "n": 11,
+          "readS": null,
+          "courseLensS": 8.5,
+          "toFirstWordsS": 1.6,
+          "toSummaryS": 2.2,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 11
+        }
+      },
+      "byComments": {
+        "1-5": {
+          "n": 25,
+          "readS": 31,
+          "courseLensS": 34.3,
+          "toFirstWordsS": 3.1,
+          "toSummaryS": 5.5,
+          "savedMedian": -0.124,
+          "faster": 11
+        },
+        "6-30": {
+          "n": 22,
+          "readS": 132.4,
+          "courseLensS": 40.9,
+          "toFirstWordsS": 3.4,
+          "toSummaryS": 6.4,
+          "savedMedian": 0.676,
+          "faster": 20
+        },
+        "31+": {
+          "n": 25,
+          "readS": 597,
+          "courseLensS": 45.6,
+          "toFirstWordsS": 3,
+          "toSummaryS": 6,
+          "savedMedian": 0.916,
+          "faster": 25
+        }
+      },
+      "toFirstWordsS": 3.1,
+      "toSummaryS": 5.4,
+      "readSummaryS": 28.6,
+      "waitAndReadS": 34.6,
+      "verdicts": {
+        "supported": 1324,
+        "partial": 36,
+        "unsupported": 0,
+        "contradicted": 0
+      },
+      "table": {
+        "accuracy": 0.9735294117647059,
+        "accuracyCI": [
+          0.9651330998550826,
+          0.9812482287238476
+        ],
+        "accuracyLenient": 0.986764705882353,
+        "claims": 1360,
+        "supported": 1324,
+        "partial": 36,
+        "unsupported": 0,
+        "contradicted": 0,
+        "citationPrecision": 0.9915579432079816,
+        "citationCoverage": 0.990874524714829,
+        "ttftMs": 992,
+        "totalMs": 3199.5,
+        "totalMsCI": [
+          2958.9625,
+          3482.5
+        ],
+        "costUsd": 0.012802499999999998,
+        "inputTokens": 4359.945454545455,
+        "outputTokens": 190.26363636363635,
+        "summaryWords": 113.5
+      }
+    },
+    "Claude Sonnet 5": {
+      "slug": "claude-sonnet-5",
+      "summaries": 110,
+      "withComments": {
+        "n": 72,
+        "readS": 132.4,
+        "courseLensS": 58.1,
+        "toFirstWordsS": 3.5,
+        "toSummaryS": 9.8,
+        "savedMedian": 0.577,
+        "faster": 50
+      },
+      "savedMedianCI": [
+        0.179,
+        0.753
+      ],
+      "bySchool": {
+        "Education": {
+          "n": 25,
+          "readS": 545.8,
+          "courseLensS": 60.8,
+          "toFirstWordsS": 3,
+          "toSummaryS": 9.2,
+          "savedMedian": 0.877,
+          "faster": 25,
+          "summarized": 25
+        },
+        "Arts & Sciences": {
+          "n": 19,
+          "readS": 121.5,
+          "courseLensS": 57.8,
+          "toFirstWordsS": 3.4,
+          "toSummaryS": 9.6,
+          "savedMedian": 0.554,
+          "faster": 13,
+          "summarized": 20
+        },
+        "Public Health": {
+          "n": 28,
+          "readS": 36.8,
+          "courseLensS": 53.2,
+          "toFirstWordsS": 4.1,
+          "toSummaryS": 10,
+          "savedMedian": -0.227,
+          "faster": 12,
+          "summarized": 28
+        },
+        "Kennedy School": {
+          "n": 26,
+          "readS": null,
+          "courseLensS": 58.8,
+          "toFirstWordsS": 3.9,
+          "toSummaryS": 9.6,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 26
+        },
+        "Medical School": {
+          "n": 11,
+          "readS": null,
+          "courseLensS": 19.9,
+          "toFirstWordsS": 1.8,
+          "toSummaryS": 3.4,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 11
+        }
+      },
+      "byComments": {
+        "1-5": {
+          "n": 25,
+          "readS": 31,
+          "courseLensS": 54.5,
+          "toFirstWordsS": 3.2,
+          "toSummaryS": 9.2,
+          "savedMedian": -0.789,
+          "faster": 6
+        },
+        "6-30": {
+          "n": 22,
+          "readS": 132.4,
+          "courseLensS": 56.1,
+          "toFirstWordsS": 3.7,
+          "toSummaryS": 10.1,
+          "savedMedian": 0.577,
+          "faster": 19
+        },
+        "31+": {
+          "n": 25,
+          "readS": 597,
+          "courseLensS": 62.5,
+          "toFirstWordsS": 3.5,
+          "toSummaryS": 10.1,
+          "savedMedian": 0.889,
+          "faster": 25
+        }
+      },
+      "toFirstWordsS": 3.5,
+      "toSummaryS": 9.4,
+      "readSummaryS": 47.1,
+      "waitAndReadS": 56.7,
+      "verdicts": {
+        "supported": 1549,
+        "partial": 338,
+        "unsupported": 31,
+        "contradicted": 10
+      },
+      "table": {
+        "accuracy": 0.8034232365145229,
+        "accuracyCI": [
+          0.7834266430738389,
+          0.8231256599788807
+        ],
+        "accuracyLenient": 0.8910788381742739,
+        "claims": 1928,
+        "supported": 1549,
+        "partial": 338,
+        "unsupported": 31,
+        "contradicted": 10,
+        "citationPrecision": 0.938591210114389,
+        "citationCoverage": 0.9427390791027155,
+        "ttftMs": 1280.5,
+        "totalMs": 7049,
+        "totalMsCI": [
+          6817.5,
+          7327.5
+        ],
+        "costUsd": 0.01717861272727272,
+        "inputTokens": 6384.090909090909,
+        "outputTokens": 433.7181818181818,
+        "summaryWords": 187
+      }
+    },
+    "Claude Opus 5": {
+      "slug": "claude-opus-5",
+      "summaries": 110,
+      "withComments": {
+        "n": 72,
+        "readS": 132.4,
+        "courseLensS": 62.7,
+        "toFirstWordsS": 4,
+        "toSummaryS": 11.1,
+        "savedMedian": 0.501,
+        "faster": 47
+      },
+      "savedMedianCI": [
+        0.2,
+        0.736
+      ],
+      "bySchool": {
+        "Education": {
+          "n": 25,
+          "readS": 545.8,
+          "courseLensS": 65.9,
+          "toFirstWordsS": 3.9,
+          "toSummaryS": 11.4,
+          "savedMedian": 0.874,
+          "faster": 25,
+          "summarized": 25
+        },
+        "Arts & Sciences": {
+          "n": 19,
+          "readS": 121.5,
+          "courseLensS": 62.1,
+          "toFirstWordsS": 3.9,
+          "toSummaryS": 11.1,
+          "savedMedian": 0.486,
+          "faster": 12,
+          "summarized": 20
+        },
+        "Public Health": {
+          "n": 28,
+          "readS": 36.8,
+          "courseLensS": 60,
+          "toFirstWordsS": 4.2,
+          "toSummaryS": 10.5,
+          "savedMedian": -0.206,
+          "faster": 10,
+          "summarized": 28
+        },
+        "Kennedy School": {
+          "n": 26,
+          "readS": null,
+          "courseLensS": 58.3,
+          "toFirstWordsS": 4.1,
+          "toSummaryS": 10.7,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 26
+        },
+        "Medical School": {
+          "n": 11,
+          "readS": null,
+          "courseLensS": 18.8,
+          "toFirstWordsS": 3.6,
+          "toSummaryS": 4.1,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 11
+        }
+      },
+      "byComments": {
+        "1-5": {
+          "n": 25,
+          "readS": 31,
+          "courseLensS": 57,
+          "toFirstWordsS": 4,
+          "toSummaryS": 10.6,
+          "savedMedian": -0.768,
+          "faster": 5
+        },
+        "6-30": {
+          "n": 22,
+          "readS": 132.4,
+          "courseLensS": 62.2,
+          "toFirstWordsS": 3.8,
+          "toSummaryS": 11.2,
+          "savedMedian": 0.501,
+          "faster": 17
+        },
+        "31+": {
+          "n": 25,
+          "readS": 597,
+          "courseLensS": 66.1,
+          "toFirstWordsS": 4.2,
+          "toSummaryS": 12,
+          "savedMedian": 0.882,
+          "faster": 25
+        }
+      },
+      "toFirstWordsS": 4,
+      "toSummaryS": 10.7,
+      "readSummaryS": 49.3,
+      "waitAndReadS": 60.3,
+      "verdicts": {
+        "supported": 1958,
+        "partial": 262,
+        "unsupported": 31,
+        "contradicted": 4
+      },
+      "table": {
+        "accuracy": 0.8682926829268293,
+        "accuracyCI": [
+          0.8525395112445169,
+          0.8845000444639619
+        ],
+        "accuracyLenient": 0.9263858093126386,
+        "claims": 2255,
+        "supported": 1958,
+        "partial": 262,
+        "unsupported": 31,
+        "contradicted": 4,
+        "citationPrecision": 0.945428434657731,
+        "citationCoverage": 0.9734171097148381,
+        "ttftMs": 1442,
+        "totalMs": 8352,
+        "totalMsCI": [
+          8072,
+          8703
+        ],
+        "costUsd": 0.04341721363636362,
+        "inputTokens": 6384.090909090909,
+        "outputTokens": 452.54545454545456,
+        "summaryWords": 195.5
+      }
+    },
+    "Claude Haiku 4.5": {
+      "slug": "claude-haiku-4.5",
+      "summaries": 110,
+      "withComments": {
+        "n": 72,
+        "readS": 132.4,
+        "courseLensS": 62.9,
+        "toFirstWordsS": 3.2,
+        "toSummaryS": 6.9,
+        "savedMedian": 0.502,
+        "faster": 48
+      },
+      "savedMedianCI": [
+        0.183,
+        0.748
+      ],
+      "bySchool": {
+        "Education": {
+          "n": 25,
+          "readS": 545.8,
+          "courseLensS": 70.6,
+          "toFirstWordsS": 3,
+          "toSummaryS": 6.8,
+          "savedMedian": 0.866,
+          "faster": 25,
+          "summarized": 25
+        },
+        "Arts & Sciences": {
+          "n": 19,
+          "readS": 121.5,
+          "courseLensS": 63,
+          "toFirstWordsS": 3.3,
+          "toSummaryS": 7.3,
+          "savedMedian": 0.463,
+          "faster": 12,
+          "summarized": 20
+        },
+        "Public Health": {
+          "n": 28,
+          "readS": 36.8,
+          "courseLensS": 51.3,
+          "toFirstWordsS": 3.8,
+          "toSummaryS": 6.8,
+          "savedMedian": -0.102,
+          "faster": 11,
+          "summarized": 28
+        },
+        "Kennedy School": {
+          "n": 26,
+          "readS": null,
+          "courseLensS": 57.3,
+          "toFirstWordsS": 3.8,
+          "toSummaryS": 6.8,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 26
+        },
+        "Medical School": {
+          "n": 11,
+          "readS": null,
+          "courseLensS": 11.8,
+          "toFirstWordsS": 1.6,
+          "toSummaryS": 2.1,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 11
+        }
+      },
+      "byComments": {
+        "1-5": {
+          "n": 25,
+          "readS": 31,
+          "courseLensS": 47.9,
+          "toFirstWordsS": 3,
+          "toSummaryS": 5.9,
+          "savedMedian": -0.47,
+          "faster": 5
+        },
+        "6-30": {
+          "n": 22,
+          "readS": 132.4,
+          "courseLensS": 62.9,
+          "toFirstWordsS": 3.5,
+          "toSummaryS": 7.1,
+          "savedMedian": 0.502,
+          "faster": 18
+        },
+        "31+": {
+          "n": 25,
+          "readS": 597,
+          "courseLensS": 72.7,
+          "toFirstWordsS": 3.2,
+          "toSummaryS": 7,
+          "savedMedian": 0.878,
+          "faster": 25
+        }
+      },
+      "toFirstWordsS": 3.2,
+      "toSummaryS": 6.5,
+      "readSummaryS": 51.6,
+      "waitAndReadS": 58.3,
+      "verdicts": {
+        "supported": 1599,
+        "partial": 465,
+        "unsupported": 129,
+        "contradicted": 30
+      },
+      "table": {
+        "accuracy": 0.7192982456140351,
+        "accuracyCI": [
+          0.6946233339772069,
+          0.7442680658838655
+        ],
+        "accuracyLenient": 0.8238866396761133,
+        "claims": 2223,
+        "supported": 1599,
+        "partial": 465,
+        "unsupported": 129,
+        "contradicted": 30,
+        "citationPrecision": 0.8982324584895555,
+        "citationCoverage": 0.9081133919843597,
+        "ttftMs": 1028.5,
+        "totalMs": 4204.5,
+        "totalMsCI": [
+          3974.9500000000003,
+          4424.025
+        ],
+        "costUsd": 0.007246772727272728,
+        "inputTokens": 4683.736363636363,
+        "outputTokens": 335.42727272727274,
+        "summaryWords": 204.5
+      }
+    },
+    "Gemini 3.8 Flash": {
+      "slug": "gemini-3.8-flash",
+      "summaries": 110,
+      "withComments": {
+        "n": 72,
+        "readS": 132.4,
+        "courseLensS": 51.9,
+        "toFirstWordsS": 4.1,
+        "toSummaryS": 6.8,
+        "savedMedian": 0.596,
+        "faster": 52
+      },
+      "savedMedianCI": [
+        0.385,
+        0.787
+      ],
+      "bySchool": {
+        "Education": {
+          "n": 25,
+          "readS": 545.8,
+          "courseLensS": 55.4,
+          "toFirstWordsS": 3.5,
+          "toSummaryS": 6.5,
+          "savedMedian": 0.882,
+          "faster": 25,
+          "summarized": 25
+        },
+        "Arts & Sciences": {
+          "n": 19,
+          "readS": 121.5,
+          "courseLensS": 52.4,
+          "toFirstWordsS": 4.3,
+          "toSummaryS": 7.2,
+          "savedMedian": 0.553,
+          "faster": 13,
+          "summarized": 20
+        },
+        "Public Health": {
+          "n": 28,
+          "readS": 36.8,
+          "courseLensS": 44.1,
+          "toFirstWordsS": 4.6,
+          "toSummaryS": 6.8,
+          "savedMedian": -0.08,
+          "faster": 14,
+          "summarized": 28
+        },
+        "Kennedy School": {
+          "n": 26,
+          "readS": null,
+          "courseLensS": 44.4,
+          "toFirstWordsS": 4.4,
+          "toSummaryS": 6.3,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 26
+        },
+        "Medical School": {
+          "n": 11,
+          "readS": null,
+          "courseLensS": 12.9,
+          "toFirstWordsS": 2.5,
+          "toSummaryS": 2.9,
+          "savedMedian": null,
+          "faster": null,
+          "summarized": 11
+        }
+      },
+      "byComments": {
+        "1-5": {
+          "n": 25,
+          "readS": 31,
+          "courseLensS": 44.2,
+          "toFirstWordsS": 4.1,
+          "toSummaryS": 6.2,
+          "savedMedian": -0.372,
+          "faster": 7
+        },
+        "6-30": {
+          "n": 22,
+          "readS": 132.4,
+          "courseLensS": 53,
+          "toFirstWordsS": 4.5,
+          "toSummaryS": 7.1,
+          "savedMedian": 0.566,
+          "faster": 20
+        },
+        "31+": {
+          "n": 25,
+          "readS": 597,
+          "courseLensS": 55.4,
+          "toFirstWordsS": 3.5,
+          "toSummaryS": 6.5,
+          "savedMedian": 0.903,
+          "faster": 25
+        }
+      },
+      "toFirstWordsS": 4,
+      "toSummaryS": 6.4,
+      "readSummaryS": 40.6,
+      "waitAndReadS": 46.4,
+      "verdicts": {
+        "supported": 1471,
+        "partial": 206,
+        "unsupported": 18,
+        "contradicted": 3
+      },
+      "table": {
+        "accuracy": 0.8663133097762074,
+        "accuracyCI": [
+          0.8466217471940897,
+          0.8853794989384645
+        ],
+        "accuracyLenient": 0.9269729093050648,
+        "claims": 1698,
+        "supported": 1471,
+        "partial": 206,
+        "unsupported": 18,
+        "contradicted": 3,
+        "citationPrecision": 0.9760207388204796,
+        "citationCoverage": 0.9852185089974294,
+        "ttftMs": 1738,
+        "totalMs": 3906,
+        "totalMsCI": [
+          3598,
+          4179
+        ],
+        "costUsd": 0.004494872727272727,
+        "inputTokens": 4614.027272727273,
+        "outputTokens": 275.8272727272727,
+        "summaryWords": 161
+      }
+    }
+  },
+  "steps": {
+    "sampled": 150,
+    "courses": 110,
+    "reportsReadMedian": 3,
+    "manualMain": {
+      "clicks": 3,
+      "searches": 0,
+      "pageLoads": 3,
+      "total": 6
+    },
+    "manualAll": {
+      "clicks": 5,
+      "searches": 0,
+      "pageLoads": 5,
+      "total": 10
+    },
+    "courseLens": {
+      "clicks": 1,
+      "searches": 0,
+      "pageLoads": 0,
+      "total": 1
+    },
+    "byRoute": {
+      "linked": {
+        "schools": [
+          "FAS",
+          "HGSE",
+          "HKS",
+          "HMS"
+        ],
+        "courses": 82,
+        "reportsReadMedian": 2,
+        "manualMain": {
+          "clicks": 3,
+          "searches": 0,
+          "pageLoads": 3,
+          "total": 6
+        },
+        "manualAll": {
+          "clicks": 4,
+          "searches": 0,
+          "pageLoads": 4,
+          "total": 8
+        },
+        "courseLens": {
+          "clicks": 1,
+          "searches": 0,
+          "pageLoads": 0,
+          "total": 1
+        }
+      },
+      "search": {
+        "schools": [
+          "HSPH"
+        ],
+        "courses": 28,
+        "reportsReadMedian": 3,
+        "manualMain": {
+          "clicks": 3,
+          "searches": 1,
+          "pageLoads": 4,
+          "total": 8
+        },
+        "manualAll": {
+          "clicks": 5,
+          "searches": 1,
+          "pageLoads": 6,
+          "total": 12
+        },
+        "courseLens": {
+          "clicks": 1,
+          "searches": 0,
+          "pageLoads": 0,
+          "total": 1
+        }
+      }
+    },
+    "bySchool": {
+      "FAS": {
+        "sampled": 30,
+        "courses": 20,
+        "reportsReadMedian": 2,
+        "manualMain": {
+          "clicks": 3,
+          "searches": 0,
+          "pageLoads": 3,
+          "total": 6
+        },
+        "manualAll": {
+          "clicks": 4,
+          "searches": 0,
+          "pageLoads": 4,
+          "total": 8
+        },
+        "courseLens": {
+          "clicks": 1,
+          "searches": 0,
+          "pageLoads": 0,
+          "total": 1
+        }
+      },
+      "HGSE": {
+        "sampled": 30,
+        "courses": 25,
+        "reportsReadMedian": 2,
+        "manualMain": {
+          "clicks": 3,
+          "searches": 0,
+          "pageLoads": 3,
+          "total": 6
+        },
+        "manualAll": {
+          "clicks": 4,
+          "searches": 0,
+          "pageLoads": 4,
+          "total": 8
+        },
+        "courseLens": {
+          "clicks": 1,
+          "searches": 0,
+          "pageLoads": 0,
+          "total": 1
+        }
+      },
+      "HKS": {
+        "sampled": 30,
+        "courses": 26,
+        "reportsReadMedian": 3,
+        "manualMain": {
+          "clicks": 3,
+          "searches": 0,
+          "pageLoads": 3,
+          "total": 6
+        },
+        "manualAll": {
+          "clicks": 5,
+          "searches": 0,
+          "pageLoads": 5,
+          "total": 10
+        },
+        "courseLens": {
+          "clicks": 1,
+          "searches": 0,
+          "pageLoads": 0,
+          "total": 1
+        }
+      },
+      "HMS": {
+        "sampled": 30,
+        "courses": 11,
+        "reportsReadMedian": 1,
+        "manualMain": {
+          "clicks": 3,
+          "searches": 0,
+          "pageLoads": 3,
+          "total": 6
+        },
+        "manualAll": {
+          "clicks": 3,
+          "searches": 0,
+          "pageLoads": 3,
+          "total": 6
+        },
+        "courseLens": {
+          "clicks": 1,
+          "searches": 0,
+          "pageLoads": 0,
+          "total": 1
+        }
+      },
+      "HSPH": {
+        "sampled": 30,
+        "courses": 28,
+        "reportsReadMedian": 3,
+        "manualMain": {
+          "clicks": 3,
+          "searches": 1,
+          "pageLoads": 4,
+          "total": 8
+        },
+        "manualAll": {
+          "clicks": 5,
+          "searches": 1,
+          "pageLoads": 6,
+          "total": 12
+        },
+        "courseLens": {
+          "clicks": 1,
+          "searches": 0,
+          "pageLoads": 0,
+          "total": 1
+        }
+      }
+    }
+  }
+}

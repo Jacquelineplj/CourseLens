@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "CourseLens",
+  "version": "0.2.0",
+  "description": "AI summaries of Harvard Q Reports and syllabus grading breakdowns inside my.harvard course search.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "cookies",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://qreports.fas.harvard.edu/*",
+    "https://*.bluera.com/*",
+    "https://*.tlt.harvard.edu/*",
+    "https://syllabus-files.s3.amazonaws.com/*",
+    "https://api.cs2680.com/*",
+    "http://127.0.0.1/*",
+    "http://localhost/*",
+    "https://api.openai.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "CourseLens settings",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "popup.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://my.harvard.edu/*"
+      ],
+      "js": [
+        "lib/qreport.js",
+        "lib/prompt.js",
+        "lib/pipeline.js",
+        "lib/syllabus.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

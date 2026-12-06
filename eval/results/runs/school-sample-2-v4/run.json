@@ -1,0 +1,15 @@
+{
+  "id": "school-sample-2-v4",
+  "createdAt": "2026-12-03T17:58:44.808Z",
+  "set": "school-sample-2",
+  "note": "Second random sample, drawn 2026-12-03 to measure summary prompt version 4 (a topic the data does not cover is left out instead of announced as missing): 30 taught courses from each of 5 schools (150 courses) listed for 2027 Spring, seed 2, disjoint from the first sample and the development courses. No syllabus part. Reports chosen by the rule of 3 December 2026.",
+  "heldOut": true,
+  "stratifiedBy": "school",
+  "runsPerCourse": 1,
+  "language": "en",
+  "provider": "claude-cli",
+  "effort": "low",
+  "extensionVersion": "0.1.0",
+  "judgeModel": "claude-opus-5-5",
+  "courses": 150
+}
